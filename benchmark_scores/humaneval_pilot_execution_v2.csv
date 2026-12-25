@@ -1,0 +1,31 @@
+model,task_id,entry_point,generation_status,done_reason,output_tokens,execution_status,execution_detail
+deepseek-research:latest,HumanEval/30,get_positive,completed,stop,889,PASS,0.331s
+deepseek-research:latest,HumanEval/81,numerical_letter_grade,completed,length,2048,NO_CODE,No usable completion in saved generation.
+deepseek-research:latest,HumanEval/128,prod_signs,completed,stop,1534,PASS,0.323s
+deepseek-research:latest,HumanEval/131,digits,completed,stop,2015,PASS,0.325s
+deepseek-research:latest,HumanEval/26,remove_duplicates,completed,length,2048,NO_CODE,No usable completion in saved generation.
+qwen3-research:latest,HumanEval/30,get_positive,completed,stop,14,PASS,0.326s
+qwen3-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,143,PASS,0.335s
+qwen3-research:latest,HumanEval/128,prod_signs,completed,stop,74,PASS,0.321s
+qwen3-research:latest,HumanEval/131,digits,completed,stop,57,SYNTAX_ERROR,"  File ""<stdin>"", line 11
+    has_odd = False
+IndentationError: unexpected indent
+"
+qwen3-research:latest,HumanEval/26,remove_duplicates,completed,stop,55,PASS,0.385s
+llama-research:latest,HumanEval/30,get_positive,completed,stop,14,PASS,0.326s
+llama-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,251,FAIL_TEST,"Traceback (most recent call last):
+  File ""<stdin>"", line 67, in <module>
+  File ""<stdin>"", line 55, in check
+AssertionError
+"
+llama-research:latest,HumanEval/128,prod_signs,completed,stop,72,PASS,0.320s
+llama-research:latest,HumanEval/131,digits,completed,stop,41,FAIL_TEST,"Traceback (most recent call last):
+  File ""<stdin>"", line 24, in <module>
+  File ""<stdin>"", line 20, in check
+AssertionError
+"
+llama-research:latest,HumanEval/26,remove_duplicates,completed,stop,32,FAIL_TEST,"Traceback (most recent call last):
+  File ""<stdin>"", line 32, in <module>
+  File ""<stdin>"", line 29, in check
+AssertionError
+"

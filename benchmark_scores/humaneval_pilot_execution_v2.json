@@ -1,0 +1,152 @@
+[
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/30",
+    "entry_point": "get_positive",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 889,
+    "execution_status": "PASS",
+    "execution_detail": "0.331s"
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/81",
+    "entry_point": "numerical_letter_grade",
+    "generation_status": "completed",
+    "done_reason": "length",
+    "output_tokens": 2048,
+    "execution_status": "NO_CODE",
+    "execution_detail": "No usable completion in saved generation."
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/128",
+    "entry_point": "prod_signs",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 1534,
+    "execution_status": "PASS",
+    "execution_detail": "0.323s"
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/131",
+    "entry_point": "digits",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 2015,
+    "execution_status": "PASS",
+    "execution_detail": "0.325s"
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/26",
+    "entry_point": "remove_duplicates",
+    "generation_status": "completed",
+    "done_reason": "length",
+    "output_tokens": 2048,
+    "execution_status": "NO_CODE",
+    "execution_detail": "No usable completion in saved generation."
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/30",
+    "entry_point": "get_positive",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 14,
+    "execution_status": "PASS",
+    "execution_detail": "0.326s"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/81",
+    "entry_point": "numerical_letter_grade",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 143,
+    "execution_status": "PASS",
+    "execution_detail": "0.335s"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/128",
+    "entry_point": "prod_signs",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 74,
+    "execution_status": "PASS",
+    "execution_detail": "0.321s"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/131",
+    "entry_point": "digits",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 57,
+    "execution_status": "SYNTAX_ERROR",
+    "execution_detail": "  File \"<stdin>\", line 11\n    has_odd = False\nIndentationError: unexpected indent\n"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/26",
+    "entry_point": "remove_duplicates",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 55,
+    "execution_status": "PASS",
+    "execution_detail": "0.385s"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/30",
+    "entry_point": "get_positive",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 14,
+    "execution_status": "PASS",
+    "execution_detail": "0.326s"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/81",
+    "entry_point": "numerical_letter_grade",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 251,
+    "execution_status": "FAIL_TEST",
+    "execution_detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 67, in <module>\n  File \"<stdin>\", line 55, in check\nAssertionError\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/128",
+    "entry_point": "prod_signs",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 72,
+    "execution_status": "PASS",
+    "execution_detail": "0.320s"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/131",
+    "entry_point": "digits",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 41,
+    "execution_status": "FAIL_TEST",
+    "execution_detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 24, in <module>\n  File \"<stdin>\", line 20, in check\nAssertionError\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/26",
+    "entry_point": "remove_duplicates",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 32,
+    "execution_status": "FAIL_TEST",
+    "execution_detail": "Traceback (most recent call last):\n  File \"<stdin>\", line 32, in <module>\n  File \"<stdin>\", line 29, in check\nAssertionError\n"
+  }
+]

@@ -1,0 +1,29 @@
+model,task_id,entry_point,generation_status,done_reason,output_tokens,execution_status,execution_detail
+deepseek-research:latest,HumanEval/30,get_positive,completed,stop,889,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+deepseek-research:latest,HumanEval/81,numerical_letter_grade,completed,length,2048,NO_CODE,No usable completion was generated.
+deepseek-research:latest,HumanEval/128,prod_signs,completed,stop,1534,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+deepseek-research:latest,HumanEval/131,digits,completed,stop,2015,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+deepseek-research:latest,HumanEval/26,remove_duplicates,completed,length,2048,NO_CODE,No usable completion was generated.
+qwen3-research:latest,HumanEval/30,get_positive,completed,stop,14,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+qwen3-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,143,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+qwen3-research:latest,HumanEval/128,prod_signs,completed,stop,74,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+qwen3-research:latest,HumanEval/131,digits,completed,stop,57,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+qwen3-research:latest,HumanEval/26,remove_duplicates,completed,stop,55,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+llama-research:latest,HumanEval/30,get_positive,completed,stop,14,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+llama-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,251,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+llama-research:latest,HumanEval/128,prod_signs,completed,stop,72,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+llama-research:latest,HumanEval/131,digits,completed,stop,41,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"
+llama-research:latest,HumanEval/26,remove_duplicates,completed,stop,32,RUNTIME_ERROR,"python: can't open file '/work/run.py': [Errno 13] Permission denied
+"

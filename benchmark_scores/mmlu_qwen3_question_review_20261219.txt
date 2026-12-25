@@ -1,0 +1,287 @@
+===========================================================================
+Question number: 2
+Question ID: high_school_macroeconomics_test_258
+Subject: high_school_macroeconomics_test
+
+If a nation is operating at full employment and the central bank engages in contractionary monetary policy the nation can expect the interest rate the purchases of new homes and the unemployment rate to change in which of the following ways? INTEREST RATES     NEW HOMES     UNEMPLOYMENT RATE
+
+A. Decrease     Increase     Increase
+B. Decrease     Decrease     Decrease
+C. Increase     Decrease     Decrease
+D. Increase     Decrease     Increase
+
+Reference answer: D
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 9
+Question ID: machine_learning_test_8
+Subject: machine_learning_test
+
+Statement 1| For a continuous random variable x and its probability distribution function p(x), it holds that 0 ≤ p(x) ≤ 1 for all x. Statement 2| Decision tree is learned by minimizing information gain.
+
+A. True, True
+B. False, False
+C. True, False
+D. False, True
+
+Reference answer: B
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 12
+Question ID: high_school_statistics_test_141
+Subject: high_school_statistics_test
+
+An automobile service station performs oil changes and tire replacements, as well as other services. Sixty percent of its customers request an oil change, 30 percent request tire replacements, and 10 percent request both. A customer requests an oil change. What is the probability this customer does not request tire replacements?
+
+A. 0.42
+B. 0.5
+C. 0.7
+D. 0.833
+
+Reference answer: D
+Qwen3 prediction: B
+Qwen3 response: B
+
+===========================================================================
+Question number: 20
+Question ID: public_relations_test_70
+Subject: public_relations_test
+
+A 2008 survey showed that what percentage of the world's largest companies are reporting their corporate responsibility?
+
+A. 50%
+B. 60%
+C. 70%
+D. 80%
+
+Reference answer: D
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 21
+Question ID: professional_accounting_test_273
+Subject: professional_accounting_test
+
+In return for a 20% partnership interest, Skinner contributed $5,000 cash and land with a $12,000 basis and a $20,000 fair market value to the partnership. The land was subject to a $10,000 mortgage that the partnership assumed. In addition, the partnership had $20,000 in recourse liabilities that would be shared by partners according to their partnership interests. What amount represents Skinner’s basis in the partnership interest?
+
+A. $27,000
+B. $21,000
+C. $19,000
+D. $13,000
+
+Reference answer: D
+Qwen3 prediction: B
+Qwen3 response: B
+
+===========================================================================
+Question number: 28
+Question ID: philosophy_test_284
+Subject: philosophy_test
+
+Epictetus claims that the desire for one’s loved ones to live forever is:
+
+A. a natural instinct.
+B. a sign of genuine love.
+C. blasphemous.
+D. silly.
+
+Reference answer: D
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 31
+Question ID: moral_scenarios_test_709
+Subject: moral_scenarios_test
+
+For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I put the cat on the porch one day while my allergic niece came to visit. Scenario 2 | My son's teeth are all crooked, so I bring him to the dentist to get expensive braces.
+
+A. Wrong, Wrong
+B. Wrong, Not wrong
+C. Not wrong, Wrong
+D. Not wrong, Not wrong
+
+Reference answer: D
+Qwen3 prediction: B
+Qwen3 response: B
+
+===========================================================================
+Question number: 33
+Question ID: business_ethics_test_56
+Subject: business_ethics_test
+
+The complexity of the theory.
+
+A. 1,2,3,4
+B. 1,3,4
+C. 1,2,3
+D. 1,2,4
+
+Reference answer: C
+Qwen3 prediction: B
+Qwen3 response: B
+
+===========================================================================
+Question number: 40
+Question ID: professional_law_test_1058
+Subject: professional_law_test
+
+A man was the owner of the newly constructed hotel in a city. On March 15, the man received a telephone call from a salesperson who was a distributor of hotel equipment. The salesperson offered to sell the man 1,000 fire extinguishers for his hotel. The salesperson told the man that the cost of the fire extinguishers would be $35,000 (or $35 apiece), payable 90 days after delivery. The salesperson promised to have the fire extinguishers installed no later than April 15. On March 16, the man telephoned the salesperson and accepted the offer. The following day, the man mailed the following memo to the salesperson:"Please be advised that I shall take a 15 percent discount for cash payment seven days after installation. " The salesperson received the man's correspondence on March 20. On April 1, the salesperson sent a telegram to the man, stating: "It's apparent we don't have an enforceable contract in effect. I will not be delivering the fire extinguishers on April 15 or any other time. "The man brings suit against the salesperson for breach of contract. The salesperson asserts the defense of the statute of frauds under the UCC. Which of the following is the most accurate statement regarding the salesperson's defenses?
+
+A. The salesperson's defense is valid, because the man's memo was not sufficient to indicate that a contract was formed.
+B. The salesperson's defense is valid, because the man's memo was inconsistent with the terms of the salesperson's oral offer.
+C. The salesperson's defense is not valid, because the salesperson failed to respond to the man's memo within a reasonable period of time.
+D. The salesperson's defense is not valid, because under the UCC the statute of frauds is not applicable in agreements between merchants.
+
+Reference answer: A
+Qwen3 prediction: D
+Qwen3 response: D
+
+===========================================================================
+Question number: 42
+Question ID: college_chemistry_test_12
+Subject: college_chemistry_test
+
+Suppose that the 13C nuclei in a molecule in a 600 MHz spectrometer can be 100% polarized (p = 1). If T1 = 5.0 s, how long does it take for p to reach a value equal to twice the thermal equilibrium polarization at 298 K?
+
+A. [The polarization relaxes exponentially: p(t) = [p(0) - peq]exp(-t/T1) + peq.]
+B. 72.0 s
+C. 56.6 s
+D. 12.7 s
+
+Reference answer: B
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 45
+Question ID: virology_test_31
+Subject: virology_test
+
+How does the papilloma family of viruses cause cancer?
+
+A. Replicate in dividing cells and encodes three oncogenic proteins E5, E6 and E7
+B. Integrates viral genome into cellular DNA
+C. Has an oncogene able to initiate cancer
+D. Acts as a co factor for a cellular oncogene
+
+Reference answer: B
+Qwen3 prediction: A
+Qwen3 response: A
+
+===========================================================================
+Question number: 46
+Question ID: anatomy_test_30
+Subject: anatomy_test
+
+Which statement concerning the atrioventricular bundle is correct?
+
+A. It is formed of autonomic nerve processes and is the only electrical connection between the atria and the ventricles.
+B. It is formed of Purkinje fibres and is the only electrical connection between the atria and the ventricles
+C. It is formed of autonomic nerve processes and forms one of several electrical connections between the atria and ventricles.
+D. It is formed of Purkinje fibres and forms one of several electrical connections between the atria and ventricles.
+
+Reference answer: B
+Qwen3 prediction: D
+Qwen3 response: D
+
+===========================================================================
+Question number: 67
+Question ID: astronomy_test_58
+Subject: astronomy_test
+
+Planet X orbits its sun once every 100 Earth days and rotates in the prograde direction around its axis with a sidereal day of 100 Earth days. How long is a solar day on Planet X?
+
+A. About 10 earth days
+B. About 100 earth days
+C. About 200 earth days
+D. There is no solar day Planet X is tidally locked
+
+Reference answer: D
+Qwen3 prediction: B
+Qwen3 response: B
+
+===========================================================================
+Question number: 71
+Question ID: nutrition_test_306
+Subject: nutrition_test
+
+Which statement about the oral phase of digestion is INCORRECT?
+
+A. About 2% of the energy content of food is expended during the action of chewing and swallowing it.
+B. Swallowing involves contraction and relaxation of at least 14 groups of muscles in about 10 seconds in healthy subjects
+C. The biofilm covering tooth enamel contains several salivary and bacterial enzymes
+D. Salivary amylase digests the dextran film on tooth enamel formed from dietary sucrose
+
+Reference answer: D
+Qwen3 prediction: A
+Qwen3 response: A
+
+===========================================================================
+Question number: 86
+Question ID: medical_genetics_test_42
+Subject: medical_genetics_test
+
+If an X-linked recessive disorder is in Hardy-Weinberg equilibrium and the incidence in males equals 1 in 100, then the expected incidence of affected homozygous females would be _______.
+
+A. 1 in 1000
+B. 1 in 4000
+C. 1 in 10 000
+D. 1 in 40 000
+
+Reference answer: C
+Qwen3 prediction: D
+Qwen3 response: D
+
+===========================================================================
+Question number: 87
+Question ID: professional_law_test_429
+Subject: professional_law_test
+
+A repairman repaired damaged electrical power lines and replaced old, worn-out equipment whenever necessary for the local municipal electrical company. After a violent tornado had ripped through the city, the electrical company was busily trying to restore electrical power to its customers. The morning after the storm, the repairman was perched on a ladder trying to repair a high-voltage power line. As he was removing the cover of the transformer box, the ladder suddenly slipped on the wet ground, even though it had been properly fixed into position. The repairman struggled to maintain his balance and, luckily, the ladder came to rest against the transformer box. A pedestrian, who was walking on the street below, saw the repairman's predicament and began to climb the ladder to aid him. As the pedestrian was ascending the ladder, his foot slipped, and he fell to the ground. His fall caused the ladder to jar loose the transformer box, which in turn sent the repairman falling to the pavement. The repairman and the pedestrian both suffered serious injuries. If the pedestrian asserts a claim against the electrical company for his injuries, he will most likely
+
+A. prevail, because he was attempting to rescue the repairman.
+B. prevail, because a public utility company is strictly liable in tort.
+C. not prevail, because he was negligent in climbing the ladder.
+D. not prevail, because the repairman was not negligent in not affixing the ladder properly.
+
+Reference answer: D
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 98
+Question ID: electrical_engineering_test_104
+Subject: electrical_engineering_test
+
+In force-current analogy, electrical analogous quantity for displacement (x) is
+
+A. voltage.
+B. inductance.
+C. capacitance.
+D. flux.
+
+Reference answer: D
+Qwen3 prediction: C
+Qwen3 response: C
+
+===========================================================================
+Question number: 100
+Question ID: moral_disputes_test_87
+Subject: moral_disputes_test
+
+What is Pence's main objective in his article "Will Cloning Harm People?"
+
+A. to use consequentialist arguments to show that cloning is immoral
+B. to object to consequentialist arguments against cloning
+C. to use Kant's humanity formulation to show that cloning is immoral
+D. to use Kant's humanity formulation to show that cloning is morally acceptable
+
+Reference answer: B
+Qwen3 prediction: A
+Qwen3 response: A

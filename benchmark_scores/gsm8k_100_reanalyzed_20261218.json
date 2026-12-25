@@ -1,0 +1,2744 @@
+{
+  "analysis_name": "GSM8K answer extraction re-analysis",
+  "created_at": "2026-12-18T19:29:24.246154",
+  "source_file": "[REDACTED_RESEARCH_PATH]",
+  "note": "Original experiment file is unchanged. This file contains separately extracted answers for analysis.",
+  "models": [
+    {
+      "name": "DeepSeek",
+      "tag": "deepseek-research:latest",
+      "total_questions": 100,
+      "extracted_answers": 100,
+      "not_extracted": 0,
+      "correct_answers": 94,
+      "accuracy_over_all_questions_percent": 94.0,
+      "accuracy_among_extracted_percent": 94.0,
+      "results": [
+        {
+          "sample_number": 1,
+          "reference_answer": "250",
+          "predicted_answer": "250",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 2,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 3,
+          "reference_answer": "34",
+          "predicted_answer": "34",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 4,
+          "reference_answer": "7400",
+          "predicted_answer": "7400",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 5,
+          "reference_answer": "10",
+          "predicted_answer": "13",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 6,
+          "reference_answer": "45",
+          "predicted_answer": "45",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 7,
+          "reference_answer": "440",
+          "predicted_answer": "440",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 8,
+          "reference_answer": "296",
+          "predicted_answer": "296",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 9,
+          "reference_answer": "1",
+          "predicted_answer": "1",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 10,
+          "reference_answer": "30",
+          "predicted_answer": "30",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 11,
+          "reference_answer": "93",
+          "predicted_answer": "93",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 12,
+          "reference_answer": "35",
+          "predicted_answer": "35",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 13,
+          "reference_answer": "1490",
+          "predicted_answer": "1490",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 14,
+          "reference_answer": "42",
+          "predicted_answer": "42",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 15,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 16,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 17,
+          "reference_answer": "64",
+          "predicted_answer": "64",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 18,
+          "reference_answer": "14",
+          "predicted_answer": "14",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 19,
+          "reference_answer": "77",
+          "predicted_answer": "77",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 20,
+          "reference_answer": "33",
+          "predicted_answer": "33",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 21,
+          "reference_answer": "52",
+          "predicted_answer": "52",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 22,
+          "reference_answer": "55",
+          "predicted_answer": "55",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 23,
+          "reference_answer": "47",
+          "predicted_answer": "47",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 24,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 25,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 26,
+          "reference_answer": "840",
+          "predicted_answer": "840",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 27,
+          "reference_answer": "132",
+          "predicted_answer": "132",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 28,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 29,
+          "reference_answer": "160",
+          "predicted_answer": "160",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 30,
+          "reference_answer": "14",
+          "predicted_answer": "14",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 31,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 32,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 33,
+          "reference_answer": "15",
+          "predicted_answer": "15",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 34,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 35,
+          "reference_answer": "1400",
+          "predicted_answer": "1400",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 36,
+          "reference_answer": "27",
+          "predicted_answer": "27",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 37,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 38,
+          "reference_answer": "20",
+          "predicted_answer": "20",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 39,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 40,
+          "reference_answer": "69",
+          "predicted_answer": "69",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 41,
+          "reference_answer": "15",
+          "predicted_answer": "15",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 42,
+          "reference_answer": "250",
+          "predicted_answer": "250",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 43,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 44,
+          "reference_answer": "1800",
+          "predicted_answer": "1800",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 45,
+          "reference_answer": "45",
+          "predicted_answer": "45",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 46,
+          "reference_answer": "294",
+          "predicted_answer": "294",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 47,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 48,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 49,
+          "reference_answer": "34",
+          "predicted_answer": "34",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 50,
+          "reference_answer": "80",
+          "predicted_answer": "80",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 51,
+          "reference_answer": "30",
+          "predicted_answer": "30",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 52,
+          "reference_answer": "4500",
+          "predicted_answer": "4500",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 53,
+          "reference_answer": "2",
+          "predicted_answer": "4",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 54,
+          "reference_answer": "32",
+          "predicted_answer": "32",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 55,
+          "reference_answer": "22",
+          "predicted_answer": "22",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 56,
+          "reference_answer": "68",
+          "predicted_answer": "68",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 57,
+          "reference_answer": "48",
+          "predicted_answer": "48",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 58,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 59,
+          "reference_answer": "36",
+          "predicted_answer": "36",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 60,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 61,
+          "reference_answer": "750",
+          "predicted_answer": "750",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 62,
+          "reference_answer": "11",
+          "predicted_answer": "11",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 63,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 64,
+          "reference_answer": "13",
+          "predicted_answer": "13",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 65,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 66,
+          "reference_answer": "655",
+          "predicted_answer": "655",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 67,
+          "reference_answer": "31",
+          "predicted_answer": "31",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 68,
+          "reference_answer": "5",
+          "predicted_answer": "5",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 69,
+          "reference_answer": "17",
+          "predicted_answer": "17",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 70,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 71,
+          "reference_answer": "400",
+          "predicted_answer": "400",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 72,
+          "reference_answer": "175",
+          "predicted_answer": "175",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 73,
+          "reference_answer": "251",
+          "predicted_answer": "257",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 74,
+          "reference_answer": "38",
+          "predicted_answer": "38",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 75,
+          "reference_answer": "575",
+          "predicted_answer": "575",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 76,
+          "reference_answer": "1000",
+          "predicted_answer": "600",
+          "correct": false,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 77,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 78,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 79,
+          "reference_answer": "120",
+          "predicted_answer": "120",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 80,
+          "reference_answer": "5600",
+          "predicted_answer": "5600",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 81,
+          "reference_answer": "60",
+          "predicted_answer": "60",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 82,
+          "reference_answer": "64800",
+          "predicted_answer": "64800",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 83,
+          "reference_answer": "225",
+          "predicted_answer": "225",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 84,
+          "reference_answer": "9",
+          "predicted_answer": "9",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 85,
+          "reference_answer": "90000",
+          "predicted_answer": "90000",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 86,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 87,
+          "reference_answer": "14",
+          "predicted_answer": "18",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 88,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 89,
+          "reference_answer": "18",
+          "predicted_answer": "18",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 90,
+          "reference_answer": "12",
+          "predicted_answer": "12",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 91,
+          "reference_answer": "90",
+          "predicted_answer": "90",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 92,
+          "reference_answer": "20",
+          "predicted_answer": "20",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 93,
+          "reference_answer": "56",
+          "predicted_answer": "56",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 94,
+          "reference_answer": "5",
+          "predicted_answer": "5",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 95,
+          "reference_answer": "27",
+          "predicted_answer": "27",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 96,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 97,
+          "reference_answer": "595",
+          "predicted_answer": "595",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 98,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "boxed_answer",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 99,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 100,
+          "reference_answer": "4",
+          "predicted_answer": "6",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        }
+      ]
+    },
+    {
+      "name": "Qwen3",
+      "tag": "qwen3-research:latest",
+      "total_questions": 100,
+      "extracted_answers": 100,
+      "not_extracted": 0,
+      "correct_answers": 93,
+      "accuracy_over_all_questions_percent": 93.0,
+      "accuracy_among_extracted_percent": 93.0,
+      "results": [
+        {
+          "sample_number": 1,
+          "reference_answer": "250",
+          "predicted_answer": "250",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 2,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 3,
+          "reference_answer": "34",
+          "predicted_answer": "34",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 4,
+          "reference_answer": "7400",
+          "predicted_answer": "9861",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 5,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 6,
+          "reference_answer": "45",
+          "predicted_answer": "45",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 7,
+          "reference_answer": "440",
+          "predicted_answer": "440",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 8,
+          "reference_answer": "296",
+          "predicted_answer": "296",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 9,
+          "reference_answer": "1",
+          "predicted_answer": "1",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 10,
+          "reference_answer": "30",
+          "predicted_answer": "30",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 11,
+          "reference_answer": "93",
+          "predicted_answer": "93",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 12,
+          "reference_answer": "35",
+          "predicted_answer": "35",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 13,
+          "reference_answer": "1490",
+          "predicted_answer": "1490",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 14,
+          "reference_answer": "42",
+          "predicted_answer": "42",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 15,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 16,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 17,
+          "reference_answer": "64",
+          "predicted_answer": "64",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 18,
+          "reference_answer": "14",
+          "predicted_answer": "14",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 19,
+          "reference_answer": "77",
+          "predicted_answer": "77",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 20,
+          "reference_answer": "33",
+          "predicted_answer": "33",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 21,
+          "reference_answer": "52",
+          "predicted_answer": "52",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 22,
+          "reference_answer": "55",
+          "predicted_answer": "55",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 23,
+          "reference_answer": "47",
+          "predicted_answer": "47",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 24,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 25,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 26,
+          "reference_answer": "840",
+          "predicted_answer": "840",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 27,
+          "reference_answer": "132",
+          "predicted_answer": "132",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 28,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 29,
+          "reference_answer": "160",
+          "predicted_answer": "160",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 30,
+          "reference_answer": "14",
+          "predicted_answer": "14",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 31,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 32,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 33,
+          "reference_answer": "15",
+          "predicted_answer": "15",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 34,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 35,
+          "reference_answer": "1400",
+          "predicted_answer": "1400",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 36,
+          "reference_answer": "27",
+          "predicted_answer": "27",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 37,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 38,
+          "reference_answer": "20",
+          "predicted_answer": "20",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 39,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 40,
+          "reference_answer": "69",
+          "predicted_answer": "66",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 41,
+          "reference_answer": "15",
+          "predicted_answer": "15",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 42,
+          "reference_answer": "250",
+          "predicted_answer": "250",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 43,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 44,
+          "reference_answer": "1800",
+          "predicted_answer": "1800",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 45,
+          "reference_answer": "45",
+          "predicted_answer": "45",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 46,
+          "reference_answer": "294",
+          "predicted_answer": "294",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 47,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 48,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 49,
+          "reference_answer": "34",
+          "predicted_answer": "34",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 50,
+          "reference_answer": "80",
+          "predicted_answer": "80",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 51,
+          "reference_answer": "30",
+          "predicted_answer": "30",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 52,
+          "reference_answer": "4500",
+          "predicted_answer": "4500",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 53,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 54,
+          "reference_answer": "32",
+          "predicted_answer": "32",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 55,
+          "reference_answer": "22",
+          "predicted_answer": "22",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 56,
+          "reference_answer": "68",
+          "predicted_answer": "68",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 57,
+          "reference_answer": "48",
+          "predicted_answer": "48",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 58,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 59,
+          "reference_answer": "36",
+          "predicted_answer": "36",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 60,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 61,
+          "reference_answer": "750",
+          "predicted_answer": "750",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 62,
+          "reference_answer": "11",
+          "predicted_answer": "11",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 63,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 64,
+          "reference_answer": "13",
+          "predicted_answer": "13",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 65,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 66,
+          "reference_answer": "655",
+          "predicted_answer": "655",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 67,
+          "reference_answer": "31",
+          "predicted_answer": "31",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 68,
+          "reference_answer": "5",
+          "predicted_answer": "5",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 69,
+          "reference_answer": "17",
+          "predicted_answer": "17",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 70,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 71,
+          "reference_answer": "400",
+          "predicted_answer": "400",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 72,
+          "reference_answer": "175",
+          "predicted_answer": "705",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 73,
+          "reference_answer": "251",
+          "predicted_answer": "251",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 74,
+          "reference_answer": "38",
+          "predicted_answer": "26",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 75,
+          "reference_answer": "575",
+          "predicted_answer": "575",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 76,
+          "reference_answer": "1000",
+          "predicted_answer": "1000",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 77,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 78,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 79,
+          "reference_answer": "120",
+          "predicted_answer": "120",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 80,
+          "reference_answer": "5600",
+          "predicted_answer": "5600",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 81,
+          "reference_answer": "60",
+          "predicted_answer": "60",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 82,
+          "reference_answer": "64800",
+          "predicted_answer": "2700",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 83,
+          "reference_answer": "225",
+          "predicted_answer": "225",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 84,
+          "reference_answer": "9",
+          "predicted_answer": "9",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 85,
+          "reference_answer": "90000",
+          "predicted_answer": "90000",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 86,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 87,
+          "reference_answer": "14",
+          "predicted_answer": "18",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 88,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 89,
+          "reference_answer": "18",
+          "predicted_answer": "18",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 90,
+          "reference_answer": "12",
+          "predicted_answer": "12",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 91,
+          "reference_answer": "90",
+          "predicted_answer": "90",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 92,
+          "reference_answer": "20",
+          "predicted_answer": "20",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 93,
+          "reference_answer": "56",
+          "predicted_answer": "56",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 94,
+          "reference_answer": "5",
+          "predicted_answer": "5",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 95,
+          "reference_answer": "27",
+          "predicted_answer": "26.1",
+          "correct": false,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 96,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 97,
+          "reference_answer": "595",
+          "predicted_answer": "595",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 98,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 99,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 100,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        }
+      ]
+    },
+    {
+      "name": "Llama",
+      "tag": "llama-research:latest",
+      "total_questions": 100,
+      "extracted_answers": 88,
+      "not_extracted": 12,
+      "correct_answers": 82,
+      "accuracy_over_all_questions_percent": 82.0,
+      "accuracy_among_extracted_percent": 93.18,
+      "results": [
+        {
+          "sample_number": 1,
+          "reference_answer": "250",
+          "predicted_answer": "250",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 2,
+          "reference_answer": "2",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 3,
+          "reference_answer": "34",
+          "predicted_answer": "34",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 4,
+          "reference_answer": "7400",
+          "predicted_answer": "8599",
+          "correct": false,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 5,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 6,
+          "reference_answer": "45",
+          "predicted_answer": "45",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 7,
+          "reference_answer": "440",
+          "predicted_answer": "440",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 8,
+          "reference_answer": "296",
+          "predicted_answer": "296",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 9,
+          "reference_answer": "1",
+          "predicted_answer": "1",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 10,
+          "reference_answer": "30",
+          "predicted_answer": "30",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 11,
+          "reference_answer": "93",
+          "predicted_answer": "93",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 12,
+          "reference_answer": "35",
+          "predicted_answer": "35",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 13,
+          "reference_answer": "1490",
+          "predicted_answer": "1490",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 14,
+          "reference_answer": "42",
+          "predicted_answer": "42",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 15,
+          "reference_answer": "16",
+          "predicted_answer": "20.67",
+          "correct": false,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 16,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 17,
+          "reference_answer": "64",
+          "predicted_answer": "64",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 18,
+          "reference_answer": "14",
+          "predicted_answer": "14",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 19,
+          "reference_answer": "77",
+          "predicted_answer": "77",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 20,
+          "reference_answer": "33",
+          "predicted_answer": "39",
+          "correct": false,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 21,
+          "reference_answer": "52",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "incomplete"
+        },
+        {
+          "sample_number": 22,
+          "reference_answer": "55",
+          "predicted_answer": "55",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 23,
+          "reference_answer": "47",
+          "predicted_answer": "47",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 24,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 25,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 26,
+          "reference_answer": "840",
+          "predicted_answer": "840",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 27,
+          "reference_answer": "132",
+          "predicted_answer": "132",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 28,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 29,
+          "reference_answer": "160",
+          "predicted_answer": "160",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 30,
+          "reference_answer": "14",
+          "predicted_answer": "14",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 31,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 32,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 33,
+          "reference_answer": "15",
+          "predicted_answer": "15",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 34,
+          "reference_answer": "2",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 35,
+          "reference_answer": "1400",
+          "predicted_answer": "1400",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 36,
+          "reference_answer": "27",
+          "predicted_answer": "27",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 37,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 38,
+          "reference_answer": "20",
+          "predicted_answer": "20",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 39,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 40,
+          "reference_answer": "69",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "incomplete"
+        },
+        {
+          "sample_number": 41,
+          "reference_answer": "15",
+          "predicted_answer": "15",
+          "correct": true,
+          "extraction_method": "labelled_answer",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 42,
+          "reference_answer": "250",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "incomplete"
+        },
+        {
+          "sample_number": 43,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 44,
+          "reference_answer": "1800",
+          "predicted_answer": "1800",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 45,
+          "reference_answer": "45",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 46,
+          "reference_answer": "294",
+          "predicted_answer": "294",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 47,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 48,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 49,
+          "reference_answer": "34",
+          "predicted_answer": "34",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 50,
+          "reference_answer": "80",
+          "predicted_answer": "80",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 51,
+          "reference_answer": "30",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 52,
+          "reference_answer": "4500",
+          "predicted_answer": "4500",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 53,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "labelled_answer",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 54,
+          "reference_answer": "32",
+          "predicted_answer": "32",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 55,
+          "reference_answer": "22",
+          "predicted_answer": "22",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 56,
+          "reference_answer": "68",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 57,
+          "reference_answer": "48",
+          "predicted_answer": "48",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 58,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 59,
+          "reference_answer": "36",
+          "predicted_answer": "36",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 60,
+          "reference_answer": "4",
+          "predicted_answer": "4",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 61,
+          "reference_answer": "750",
+          "predicted_answer": "750",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 62,
+          "reference_answer": "11",
+          "predicted_answer": "10",
+          "correct": false,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 63,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 64,
+          "reference_answer": "13",
+          "predicted_answer": "13",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 65,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 66,
+          "reference_answer": "655",
+          "predicted_answer": "655",
+          "correct": true,
+          "extraction_method": "labelled_answer",
+          "source_field": "output",
+          "original_status": "incomplete"
+        },
+        {
+          "sample_number": 67,
+          "reference_answer": "31",
+          "predicted_answer": "31",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 68,
+          "reference_answer": "5",
+          "predicted_answer": "5",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 69,
+          "reference_answer": "17",
+          "predicted_answer": "17",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 70,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 71,
+          "reference_answer": "400",
+          "predicted_answer": "400",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 72,
+          "reference_answer": "175",
+          "predicted_answer": "175",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 73,
+          "reference_answer": "251",
+          "predicted_answer": "251",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 74,
+          "reference_answer": "38",
+          "predicted_answer": "38",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 75,
+          "reference_answer": "575",
+          "predicted_answer": "575",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 76,
+          "reference_answer": "1000",
+          "predicted_answer": "1000",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 77,
+          "reference_answer": "2",
+          "predicted_answer": "2",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 78,
+          "reference_answer": "3",
+          "predicted_answer": "3",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 79,
+          "reference_answer": "120",
+          "predicted_answer": "120",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 80,
+          "reference_answer": "5600",
+          "predicted_answer": "5600",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 81,
+          "reference_answer": "60",
+          "predicted_answer": "60",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 82,
+          "reference_answer": "64800",
+          "predicted_answer": "64800",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 83,
+          "reference_answer": "225",
+          "predicted_answer": "435",
+          "correct": false,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 84,
+          "reference_answer": "9",
+          "predicted_answer": "9",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 85,
+          "reference_answer": "90000",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 86,
+          "reference_answer": "16",
+          "predicted_answer": "16",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 87,
+          "reference_answer": "14",
+          "predicted_answer": "18",
+          "correct": false,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 88,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 89,
+          "reference_answer": "18",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "incomplete"
+        },
+        {
+          "sample_number": 90,
+          "reference_answer": "12",
+          "predicted_answer": "12",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 91,
+          "reference_answer": "90",
+          "predicted_answer": "90",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 92,
+          "reference_answer": "20",
+          "predicted_answer": "20",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 93,
+          "reference_answer": "56",
+          "predicted_answer": "56",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 94,
+          "reference_answer": "5",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 95,
+          "reference_answer": "27",
+          "predicted_answer": "27",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 96,
+          "reference_answer": "7",
+          "predicted_answer": "7",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 97,
+          "reference_answer": "595",
+          "predicted_answer": "595",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 98,
+          "reference_answer": "10",
+          "predicted_answer": "10",
+          "correct": true,
+          "extraction_method": "final_numeric_line",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        },
+        {
+          "sample_number": 99,
+          "reference_answer": "8",
+          "predicted_answer": "8",
+          "correct": true,
+          "extraction_method": "hash_marker",
+          "source_field": "output",
+          "original_status": "completed"
+        },
+        {
+          "sample_number": 100,
+          "reference_answer": "4",
+          "predicted_answer": null,
+          "correct": false,
+          "extraction_method": "not_extracted",
+          "source_field": "output",
+          "original_status": "answer_not_extracted"
+        }
+      ]
+    }
+  ]
+}

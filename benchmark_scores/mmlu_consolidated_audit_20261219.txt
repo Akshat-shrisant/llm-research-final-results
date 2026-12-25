@@ -1,0 +1,28 @@
+CONSOLIDATED MMLU AUDIT
+============================================================
+
+Total audit records: 93
+
+deepseek-research:latest
+Audit records: 33
+Special review records: 5
+
+qwen3-research:latest
+Audit records: 18
+Special review records: 3
+
+llama-research:latest
+Audit records: 42
+Special review records: 8
+
+
+SPECIAL REVIEW QUESTIONS
+============================================================
+business_ethics_test_56: Incomplete question; recover full source
+virology_test_31: Potentially ambiguous HPV mechanism
+anatomy_test_30: Imprecise AV bundle terminology
+computer_security_test_96: Identify versus locate ambiguity
+econometrics_test_55: Potential answer-key or statement defect
+college_computer_science_test_53: Review mathematical interpretation
+high_school_physics_test_41: Review resonance configuration and explanation
+high_school_computer_science_test_11: Missing question context; recover full source

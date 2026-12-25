@@ -1,0 +1,149 @@
+[
+  {
+    "benchmark_or_metric": "MMLU",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "64/95",
+    "score_percent": 67.37,
+    "notes": "Final sample: 95; 5 excluded after manual verification."
+  },
+  {
+    "benchmark_or_metric": "MMLU",
+    "model": "Qwen3-8B",
+    "score_count": "79/95",
+    "score_percent": 83.16,
+    "notes": "Final sample: 95; 5 excluded after manual verification."
+  },
+  {
+    "benchmark_or_metric": "MMLU",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "58/95",
+    "score_percent": 61.05,
+    "notes": "Final sample: 95; 5 excluded after manual verification."
+  },
+  {
+    "benchmark_or_metric": "GSM8K",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "94/100",
+    "score_percent": 94.0,
+    "notes": "Use 94/100 per uploaded final adjudication; paper draft previously stated 96/100 and must be corrected."
+  },
+  {
+    "benchmark_or_metric": "GSM8K",
+    "model": "Qwen3-8B",
+    "score_count": "93/100",
+    "score_percent": 93.0,
+    "notes": "Two answer-key corrections recorded before final scoring."
+  },
+  {
+    "benchmark_or_metric": "GSM8K",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "88/100",
+    "score_percent": 88.0,
+    "notes": "Two answer-key corrections recorded before final scoring."
+  },
+  {
+    "benchmark_or_metric": "HumanEval",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "93/164",
+    "score_percent": 56.71,
+    "notes": "Corrected execution; one solution per task (pass@1)."
+  },
+  {
+    "benchmark_or_metric": "HumanEval",
+    "model": "Qwen3-8B",
+    "score_count": "103/164",
+    "score_percent": 62.8,
+    "notes": "Corrected execution; one solution per task (pass@1)."
+  },
+  {
+    "benchmark_or_metric": "HumanEval",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "71/164",
+    "score_percent": 43.29,
+    "notes": "Corrected execution; one solution per task (pass@1)."
+  },
+  {
+    "benchmark_or_metric": "IFEval strict prompt",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "",
+    "score_percent": 52.13,
+    "notes": "541 prompts; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval strict instruction",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "",
+    "score_percent": 64.03,
+    "notes": "834 instructions; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval loose prompt",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "",
+    "score_percent": 54.53,
+    "notes": "541 prompts; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval loose instruction",
+    "model": "DeepSeek-R1-Distill-Qwen-7B",
+    "score_count": "",
+    "score_percent": 65.59,
+    "notes": "834 instructions; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval strict prompt",
+    "model": "Qwen3-8B",
+    "score_count": "",
+    "score_percent": 83.55,
+    "notes": "541 prompts; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval strict instruction",
+    "model": "Qwen3-8B",
+    "score_count": "",
+    "score_percent": 89.09,
+    "notes": "834 instructions; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval loose prompt",
+    "model": "Qwen3-8B",
+    "score_count": "",
+    "score_percent": 86.14,
+    "notes": "541 prompts; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval loose instruction",
+    "model": "Qwen3-8B",
+    "score_count": "",
+    "score_percent": 90.77,
+    "notes": "834 instructions; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval strict prompt",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "",
+    "score_percent": 74.49,
+    "notes": "541 prompts; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval strict instruction",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "",
+    "score_percent": 81.53,
+    "notes": "834 instructions; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval loose prompt",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "",
+    "score_percent": 79.11,
+    "notes": "541 prompts; official evaluation outputs."
+  },
+  {
+    "benchmark_or_metric": "IFEval loose instruction",
+    "model": "Llama-3.1-8B-Instruct",
+    "score_count": "",
+    "score_percent": 85.01,
+    "notes": "834 instructions; official evaluation outputs."
+  }
+]

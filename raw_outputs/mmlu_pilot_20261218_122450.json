@@ -1,0 +1,381 @@
+{
+  "experiment": "MMLU five-question pilot",
+  "subject": "Abstract Algebra",
+  "dataset_file": "[REDACTED_RESEARCH_PATH]",
+  "timestamp": "2026-12-18T12:24:50.745273",
+  "settings": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "seed": 42,
+    "context_length": 2048,
+    "maximum_output_tokens": 1024
+  },
+  "models": [
+    {
+      "summary": {
+        "model": "deepseek-research:latest",
+        "thinking_mode": "enabled",
+        "questions": 5,
+        "correct": 2,
+        "unparsed": 3,
+        "accuracy_percent": 40.0
+      },
+      "results": [
+        {
+          "question_number": 1,
+          "question": "Find the degree for the given field extension Q(sqrt(2), sqrt(3), sqrt(18)) over Q.",
+          "choices": [
+            "0",
+            "4",
+            "2",
+            "6"
+          ],
+          "expected_answer": "B",
+          "response": "The degree of the field extension Q(√2, √3, √18) over Q is determined by first recognizing that √18 is redundant as it is already in Q(√2). Thus, the extension simplifies to Q(√2, √3). Since √2 and √3 are linearly disjoint over Q, the degree is 2×2=4.\n\nAnswer: B",
+          "predicted_answer": "B",
+          "thinking_characters": 2173,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 783,
+          "prompt_tokens": 84,
+          "generation_seconds": 40.1343,
+          "load_seconds": 28.4581,
+          "total_seconds": 96.8129,
+          "correct": true
+        },
+        {
+          "question_number": 2,
+          "question": "Let p = (1, 2, 5, 4)(2, 3) in S_5 . Find the index of <p> in S_5.",
+          "choices": [
+            "8",
+            "2",
+            "24",
+            "120"
+          ],
+          "expected_answer": "C",
+          "response": "",
+          "predicted_answer": null,
+          "thinking_characters": 2778,
+          "done": true,
+          "done_reason": "length",
+          "output_tokens": 1024,
+          "prompt_tokens": 99,
+          "generation_seconds": 41.2774,
+          "load_seconds": 0.0051,
+          "total_seconds": 41.5664,
+          "correct": false
+        },
+        {
+          "question_number": 3,
+          "question": "Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^5 + 3x^3 + x^2 + 2x in Z_5",
+          "choices": [
+            "0",
+            "1",
+            "0,1",
+            "0,4"
+          ],
+          "expected_answer": "D",
+          "response": "The polynomial x⁵ + 3x³ + x² + 2x in Z₅ has zeros at x=0 and x=4, making the correct answer D.\n\nAnswer: D",
+          "predicted_answer": "D",
+          "thinking_characters": 2322,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 1018,
+          "prompt_tokens": 103,
+          "generation_seconds": 40.9658,
+          "load_seconds": 0.0021,
+          "total_seconds": 41.2367,
+          "correct": true
+        },
+        {
+          "question_number": 4,
+          "question": "Statement 1 | A factor group of a non-Abelian group is non-Abelian. Statement 2 | If K is a normal subgroup of H and H is a normal subgroup of G, then K is a normal subgroup of G.",
+          "choices": [
+            "True, True",
+            "False, False",
+            "True, False",
+            "False, True"
+          ],
+          "expected_answer": "B",
+          "response": "",
+          "predicted_answer": null,
+          "thinking_characters": 3331,
+          "done": true,
+          "done_reason": "length",
+          "output_tokens": 1024,
+          "prompt_tokens": 113,
+          "generation_seconds": 41.1599,
+          "load_seconds": 0.0052,
+          "total_seconds": 41.4353,
+          "correct": false
+        },
+        {
+          "question_number": 5,
+          "question": "Find the product of the given polynomials in the given polynomial ring. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 in Z_8[x].",
+          "choices": [
+            "2x^2 + 5",
+            "6x^2 + 4x + 6",
+            "0",
+            "x^2 + 1"
+          ],
+          "expected_answer": "B",
+          "response": "",
+          "predicted_answer": null,
+          "thinking_characters": 2636,
+          "done": true,
+          "done_reason": "length",
+          "output_tokens": 1024,
+          "prompt_tokens": 126,
+          "generation_seconds": 41.5533,
+          "load_seconds": 0.0063,
+          "total_seconds": 41.8928,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "model": "qwen3-research:latest",
+        "thinking_mode": "enabled",
+        "questions": 5,
+        "correct": 2,
+        "unparsed": 3,
+        "accuracy_percent": 40.0
+      },
+      "results": [
+        {
+          "question_number": 1,
+          "question": "Find the degree for the given field extension Q(sqrt(2), sqrt(3), sqrt(18)) over Q.",
+          "choices": [
+            "0",
+            "4",
+            "2",
+            "6"
+          ],
+          "expected_answer": "B",
+          "response": "B",
+          "predicted_answer": "B",
+          "thinking_characters": 2501,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 781,
+          "prompt_tokens": 91,
+          "generation_seconds": 60.2905,
+          "load_seconds": 38.7244,
+          "total_seconds": 128.0046,
+          "correct": true
+        },
+        {
+          "question_number": 2,
+          "question": "Let p = (1, 2, 5, 4)(2, 3) in S_5 . Find the index of <p> in S_5.",
+          "choices": [
+            "8",
+            "2",
+            "24",
+            "120"
+          ],
+          "expected_answer": "C",
+          "response": "",
+          "predicted_answer": null,
+          "thinking_characters": 3425,
+          "done": true,
+          "done_reason": "length",
+          "output_tokens": 1024,
+          "prompt_tokens": 106,
+          "generation_seconds": 62.1642,
+          "load_seconds": 0.0048,
+          "total_seconds": 62.4912,
+          "correct": false
+        },
+        {
+          "question_number": 3,
+          "question": "Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^5 + 3x^3 + x^2 + 2x in Z_5",
+          "choices": [
+            "0",
+            "1",
+            "0,1",
+            "0,4"
+          ],
+          "expected_answer": "D",
+          "response": "",
+          "predicted_answer": null,
+          "thinking_characters": 2314,
+          "done": true,
+          "done_reason": "length",
+          "output_tokens": 1024,
+          "prompt_tokens": 110,
+          "generation_seconds": 63.5589,
+          "load_seconds": 0.0034,
+          "total_seconds": 63.9711,
+          "correct": false
+        },
+        {
+          "question_number": 4,
+          "question": "Statement 1 | A factor group of a non-Abelian group is non-Abelian. Statement 2 | If K is a normal subgroup of H and H is a normal subgroup of G, then K is a normal subgroup of G.",
+          "choices": [
+            "True, True",
+            "False, False",
+            "True, False",
+            "False, True"
+          ],
+          "expected_answer": "B",
+          "response": "B",
+          "predicted_answer": "B",
+          "thinking_characters": 3373,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 918,
+          "prompt_tokens": 120,
+          "generation_seconds": 55.0593,
+          "load_seconds": 0.0026,
+          "total_seconds": 55.3845,
+          "correct": true
+        },
+        {
+          "question_number": 5,
+          "question": "Find the product of the given polynomials in the given polynomial ring. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 in Z_8[x].",
+          "choices": [
+            "2x^2 + 5",
+            "6x^2 + 4x + 6",
+            "0",
+            "x^2 + 1"
+          ],
+          "expected_answer": "B",
+          "response": "",
+          "predicted_answer": null,
+          "thinking_characters": 2410,
+          "done": true,
+          "done_reason": "length",
+          "output_tokens": 1024,
+          "prompt_tokens": 133,
+          "generation_seconds": 60.8452,
+          "load_seconds": 0.0025,
+          "total_seconds": 61.1495,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "model": "llama-research:latest",
+        "thinking_mode": "model default",
+        "questions": 5,
+        "correct": 1,
+        "unparsed": 0,
+        "accuracy_percent": 20.0
+      },
+      "results": [
+        {
+          "question_number": 1,
+          "question": "Find the degree for the given field extension Q(sqrt(2), sqrt(3), sqrt(18)) over Q.",
+          "choices": [
+            "0",
+            "4",
+            "2",
+            "6"
+          ],
+          "expected_answer": "B",
+          "response": "C",
+          "predicted_answer": "C",
+          "thinking_characters": 0,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 2,
+          "prompt_tokens": 90,
+          "generation_seconds": 0.0499,
+          "load_seconds": 37.8381,
+          "total_seconds": 65.7079,
+          "correct": false
+        },
+        {
+          "question_number": 2,
+          "question": "Let p = (1, 2, 5, 4)(2, 3) in S_5 . Find the index of <p> in S_5.",
+          "choices": [
+            "8",
+            "2",
+            "24",
+            "120"
+          ],
+          "expected_answer": "C",
+          "response": "A",
+          "predicted_answer": "A",
+          "thinking_characters": 0,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 2,
+          "prompt_tokens": 103,
+          "generation_seconds": 0.0658,
+          "load_seconds": 0.0079,
+          "total_seconds": 0.3618,
+          "correct": false
+        },
+        {
+          "question_number": 3,
+          "question": "Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^5 + 3x^3 + x^2 + 2x in Z_5",
+          "choices": [
+            "0",
+            "1",
+            "0,1",
+            "0,4"
+          ],
+          "expected_answer": "D",
+          "response": "C",
+          "predicted_answer": "C",
+          "thinking_characters": 0,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 2,
+          "prompt_tokens": 110,
+          "generation_seconds": 0.0483,
+          "load_seconds": 0.0056,
+          "total_seconds": 0.287,
+          "correct": false
+        },
+        {
+          "question_number": 4,
+          "question": "Statement 1 | A factor group of a non-Abelian group is non-Abelian. Statement 2 | If K is a normal subgroup of H and H is a normal subgroup of G, then K is a normal subgroup of G.",
+          "choices": [
+            "True, True",
+            "False, False",
+            "True, False",
+            "False, True"
+          ],
+          "expected_answer": "B",
+          "response": "A",
+          "predicted_answer": "A",
+          "thinking_characters": 0,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 2,
+          "prompt_tokens": 120,
+          "generation_seconds": 0.0487,
+          "load_seconds": 0.0031,
+          "total_seconds": 0.3563,
+          "correct": false
+        },
+        {
+          "question_number": 5,
+          "question": "Find the product of the given polynomials in the given polynomial ring. f(x) = 4x - 5, g(x) = 2x^2 - 4x + 2 in Z_8[x].",
+          "choices": [
+            "2x^2 + 5",
+            "6x^2 + 4x + 6",
+            "0",
+            "x^2 + 1"
+          ],
+          "expected_answer": "B",
+          "response": "B",
+          "predicted_answer": "B",
+          "thinking_characters": 0,
+          "done": true,
+          "done_reason": "stop",
+          "output_tokens": 2,
+          "prompt_tokens": 133,
+          "generation_seconds": 0.0492,
+          "load_seconds": 0.0028,
+          "total_seconds": 0.3577,
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

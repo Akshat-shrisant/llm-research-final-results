@@ -1,0 +1,1157 @@
+model,task_id,entry_point,generation_status,done_reason,output_tokens,execution_status,execution_seconds,execution_detail
+deepseek-research:latest,HumanEval/0,has_close_elements,completed,stop,1896,PASS,0.55,All official tests passed.
+deepseek-research:latest,HumanEval/1,separate_paren_groups,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/2,truncate_number,completed,stop,690,PASS,0.316,All official tests passed.
+deepseek-research:latest,HumanEval/3,below_zero,completed,stop,1020,PASS,0.393,All official tests passed.
+deepseek-research:latest,HumanEval/4,mean_absolute_deviation,completed,stop,1026,PASS,0.413,All official tests passed.
+deepseek-research:latest,HumanEval/5,intersperse,completed,stop,1352,PASS,0.411,All official tests passed.
+deepseek-research:latest,HumanEval/6,parse_nested_parens,completed,stop,1507,PASS,0.399,All official tests passed.
+deepseek-research:latest,HumanEval/7,filter_by_substring,completed,stop,826,PASS,0.356,All official tests passed.
+deepseek-research:latest,HumanEval/8,sum_product,completed,stop,1023,PASS,0.406,All official tests passed.
+deepseek-research:latest,HumanEval/9,rolling_max,completed,stop,1471,PASS,0.389,All official tests passed.
+deepseek-research:latest,HumanEval/10,make_palindrome,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/11,string_xor,completed,stop,1259,PASS,0.372,All official tests passed.
+deepseek-research:latest,HumanEval/12,longest,completed,stop,1287,PASS,0.391,All official tests passed.
+deepseek-research:latest,HumanEval/13,greatest_common_divisor,completed,stop,1383,PASS,0.32,All official tests passed.
+deepseek-research:latest,HumanEval/14,all_prefixes,completed,stop,1116,PASS,0.394,All official tests passed.
+deepseek-research:latest,HumanEval/15,string_sequence,completed,stop,1064,PASS,0.327,All official tests passed.
+deepseek-research:latest,HumanEval/16,count_distinct_characters,completed,stop,932,PASS,0.374,All official tests passed.
+deepseek-research:latest,HumanEval/17,parse_music,completed,stop,1475,PASS,0.395,All official tests passed.
+deepseek-research:latest,HumanEval/18,how_many_times,completed,length,2048,PASS,0.332,All official tests passed.
+deepseek-research:latest,HumanEval/19,sort_numbers,completed,stop,1231,PASS,0.386,All official tests passed.
+deepseek-research:latest,HumanEval/20,find_closest_elements,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/21,rescale_to_unit,completed,stop,1814,PASS,0.388,All official tests passed.
+deepseek-research:latest,HumanEval/22,filter_integers,completed,stop,1159,PASS,0.37,All official tests passed.
+deepseek-research:latest,HumanEval/23,strlen,completed,stop,673,PASS,0.311,All official tests passed.
+deepseek-research:latest,HumanEval/24,largest_divisor,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/25,factorize,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/26,remove_duplicates,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/27,flip_case,completed,stop,1568,PASS,0.312,All official tests passed.
+deepseek-research:latest,HumanEval/28,concatenate,completed,stop,725,PASS,0.412,All official tests passed.
+deepseek-research:latest,HumanEval/29,filter_by_prefix,completed,stop,1035,PASS,0.403,All official tests passed.
+deepseek-research:latest,HumanEval/30,get_positive,completed,stop,877,PASS,0.342,All official tests passed.
+deepseek-research:latest,HumanEval/31,is_prime,completed,stop,1292,PASS,0.318,All official tests passed.
+deepseek-research:latest,HumanEval/32,find_zero,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/33,sort_third,completed,length,2048,PASS,0.349,All official tests passed.
+deepseek-research:latest,HumanEval/34,unique,completed,stop,1802,PASS,0.329,All official tests passed.
+deepseek-research:latest,HumanEval/35,max_element,completed,stop,570,PASS,0.318,All official tests passed.
+deepseek-research:latest,HumanEval/36,fizz_buzz,completed,stop,1784,PASS,0.334,All official tests passed.
+deepseek-research:latest,HumanEval/37,sort_even,completed,stop,1887,PASS,0.311,All official tests passed.
+deepseek-research:latest,HumanEval/38,decode_cyclic,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/39,prime_fib,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/40,triples_sum_to_zero,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/41,car_race_collision,completed,stop,1966,PASS,0.35,All official tests passed.
+deepseek-research:latest,HumanEval/42,incr_list,completed,stop,839,PASS,0.325,All official tests passed.
+deepseek-research:latest,HumanEval/43,pairs_sum_to_zero,completed,stop,1483,PASS,0.352,All official tests passed.
+deepseek-research:latest,HumanEval/44,change_base,completed,stop,1524,PASS,0.335,All official tests passed.
+deepseek-research:latest,HumanEval/45,triangle_area,completed,stop,736,PASS,0.446,All official tests passed.
+deepseek-research:latest,HumanEval/46,fib4,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/47,median,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/48,is_palindrome,completed,stop,752,PASS,0.356,All official tests passed.
+deepseek-research:latest,HumanEval/49,modp,completed,stop,1105,PASS,0.382,All official tests passed.
+deepseek-research:latest,HumanEval/50,decode_shift,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/51,remove_vowels,completed,stop,1230,PASS,0.32,All official tests passed.
+deepseek-research:latest,HumanEval/52,below_threshold,completed,stop,972,PASS,0.335,All official tests passed.
+deepseek-research:latest,HumanEval/53,add,completed,stop,352,PASS,0.35,All official tests passed.
+deepseek-research:latest,HumanEval/54,same_chars,completed,stop,1847,PASS,0.329,All official tests passed.
+deepseek-research:latest,HumanEval/55,fib,completed,stop,1451,PASS,0.358,All official tests passed.
+deepseek-research:latest,HumanEval/56,correct_bracketing,completed,stop,1787,PASS,0.391,All official tests passed.
+deepseek-research:latest,HumanEval/57,monotonic,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/58,common,completed,stop,985,PASS,0.366,All official tests passed.
+deepseek-research:latest,HumanEval/59,largest_prime_factor,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/60,sum_to_n,completed,stop,740,PASS,0.365,All official tests passed.
+deepseek-research:latest,HumanEval/61,correct_bracketing,completed,stop,1104,PASS,0.331,All official tests passed.
+deepseek-research:latest,HumanEval/62,derivative,completed,stop,1951,PASS,0.354,All official tests passed.
+deepseek-research:latest,HumanEval/63,fibfib,completed,stop,1953,PASS,0.345,All official tests passed.
+deepseek-research:latest,HumanEval/64,vowels_count,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/65,circular_shift,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/66,digitSum,completed,stop,1322,PASS,0.367,All official tests passed.
+deepseek-research:latest,HumanEval/67,fruit_distribution,completed,stop,1545,PASS,0.434,All official tests passed.
+deepseek-research:latest,HumanEval/68,pluck,completed,length,2048,SYNTAX_ERROR,0.328,"  File ""<stdin>"", line 36
+    To solve this problem, we need to write a function that identifies the smallest even value in a given array of non-negative integers and returns this value along with its index. If there are no even values or the array is empty, the
+       ^^^^^
+SyntaxError: invalid syntax
+"
+deepseek-research:latest,HumanEval/69,search,completed,stop,1991,PASS,0.326,All official tests passed.
+deepseek-research:latest,HumanEval/70,strange_sort_list,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/71,triangle_area,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/72,will_it_fly,completed,stop,1205,PASS,0.334,All official tests passed.
+deepseek-research:latest,HumanEval/73,smallest_change,completed,stop,1195,PASS,0.304,All official tests passed.
+deepseek-research:latest,HumanEval/74,total_match,completed,stop,1388,PASS,0.318,All official tests passed.
+deepseek-research:latest,HumanEval/75,is_multiply_prime,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/76,is_simple_power,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/77,iscube,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/78,hex_key,completed,stop,1378,PASS,0.358,All official tests passed.
+deepseek-research:latest,HumanEval/79,decimal_to_binary,completed,stop,1636,PASS,0.387,All official tests passed.
+deepseek-research:latest,HumanEval/80,is_happy,completed,stop,1609,PASS,0.356,All official tests passed.
+deepseek-research:latest,HumanEval/81,numerical_letter_grade,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/82,prime_length,completed,stop,1472,PASS,0.379,All official tests passed.
+deepseek-research:latest,HumanEval/83,starts_one_ends,completed,length,2048,SYNTAX_ERROR,0.314,"  File ""<stdin>"", line 7
+    To solve this problem, we need to determine the count of n-digit positive integers that either start with the digit 1 or end with the digit 1. We will use the principle of inclusion-exclusion to avoid double-counting numbers that both start and end with 1.\n\n    ### Approach\n    1. **Count of numbers starting with 1**: For an n-digit number, the first digit is fixed as 1, and the remaining n-1 digits can be any digit from 0 to 9. This gives us \(10^{(n-1)}\) such numbers.\n    2. **Count of numbers ending with 1**: The last digit is fixed as 1, and the first n-1 digits can be any digit except that the first digit cannot be 0. This gives us \(9 \times 10^{(n-2)}\) such numbers.\n    3. **Count of numbers that both start and end with 1**: The first digit is 1, the last digit is 1, and the middle n-2 digits can be any digit. This gives us
+       ^^^^^
+SyntaxError: invalid syntax
+"
+deepseek-research:latest,HumanEval/84,solve,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/85,add,completed,stop,1447,PASS,0.363,All official tests passed.
+deepseek-research:latest,HumanEval/86,anti_shuffle,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/87,get_row,completed,stop,1730,PASS,0.318,All official tests passed.
+deepseek-research:latest,HumanEval/88,sort_array,completed,length,2048,SYNTAX_ERROR,0.319,"  File ""<stdin>"", line 8
+    4. **Sorting**: Use Python's built-in `sorted` function to sort the array in the determined order. If the sum is odd, sort in ascending order; if even, sort in descending order.
+                              ^
+SyntaxError: unterminated string literal (detected at line 8)
+"
+deepseek-research:latest,HumanEval/89,encrypt,completed,stop,1540,PASS,0.323,All official tests passed.
+deepseek-research:latest,HumanEval/90,next_smallest,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/91,is_bored,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/92,any_int,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/93,encode,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/94,skjkasdkd,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/95,check_dict_case,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/96,count_up_to,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/97,multiply,completed,stop,1486,PASS,0.381,All official tests passed.
+deepseek-research:latest,HumanEval/98,count_upper,completed,stop,1412,PASS,0.339,All official tests passed.
+deepseek-research:latest,HumanEval/99,closest_integer,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/100,make_a_pile,completed,stop,1389,PASS,0.319,All official tests passed.
+deepseek-research:latest,HumanEval/101,words_string,completed,stop,1575,PASS,0.276,All official tests passed.
+deepseek-research:latest,HumanEval/102,choose_num,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/103,rounded_avg,completed,length,2048,FAIL_TEST,0.341,"Traceback (most recent call last):
+  File ""<stdin>"", line 30, in <module>
+  File ""<stdin>"", line 12, in check
+AssertionError
+"
+deepseek-research:latest,HumanEval/104,unique_digits,completed,stop,1502,PASS,0.282,All official tests passed.
+deepseek-research:latest,HumanEval/105,by_length,completed,length,2048,SYNTAX_ERROR,0.326,"  File ""<stdin>"", line 24
+    To solve this problem, we need to process an array of integers and return a list of strings based on specific rules. The steps involve filtering, sorting, reversing, and converting the integers to their corresponding word names.\n\n    ### Approach\n    1. **Filter the Array**: First, we filter the input array to include only integers between 1 and 9, inclusive. This step ensures that any non-integer values or values outside the specified range are ignored.\n    2. **Sort the Filtered Array**: The filtered array is then sorted in ascending order.\n    3. **Reverse the Sorted Array**: The sorted array is reversed to get
+       ^^^^^
+SyntaxError: invalid syntax
+"
+deepseek-research:latest,HumanEval/106,f,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/107,even_odd_palindrome,completed,stop,2037,PASS,0.268,All official tests passed.
+deepseek-research:latest,HumanEval/108,count_nums,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/109,move_one_ball,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/110,exchange,completed,stop,1557,PASS,0.308,All official tests passed.
+deepseek-research:latest,HumanEval/111,histogram,completed,stop,1383,PASS,0.3,All official tests passed.
+deepseek-research:latest,HumanEval/112,reverse_delete,completed,stop,1244,PASS,0.306,All official tests passed.
+deepseek-research:latest,HumanEval/113,odd_count,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/114,minSubArraySum,completed,stop,1962,PASS,0.29,All official tests passed.
+deepseek-research:latest,HumanEval/115,max_fill,completed,stop,1451,PASS,0.301,All official tests passed.
+deepseek-research:latest,HumanEval/116,sort_array,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/117,select_words,completed,stop,1861,PASS,0.295,All official tests passed.
+deepseek-research:latest,HumanEval/118,get_closest_vowel,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/119,match_parens,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/120,maximum,completed,stop,1152,PASS,0.323,All official tests passed.
+deepseek-research:latest,HumanEval/121,solution,completed,length,2048,PASS,0.307,All official tests passed.
+deepseek-research:latest,HumanEval/122,add_elements,completed,length,2048,SYNTAX_ERROR,0.301,"  File ""<stdin>"", line 2
+    To solve this problem, we need to write a function that returns the sum of elements from a given array that have at most two digits, considering only the first `k` elements of the array.
+       ^^^^^
+SyntaxError: invalid syntax
+"
+deepseek-research:latest,HumanEval/123,get_odd_collatz,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/124,valid_date,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/125,split_words,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/126,is_sorted,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/127,intersection,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/128,prod_signs,completed,length,2048,PASS,0.327,All official tests passed.
+deepseek-research:latest,HumanEval/129,minPath,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/130,tri,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/131,digits,completed,length,2048,FAIL_TEST,0.266,"Traceback (most recent call last):
+  File ""<stdin>"", line 25, in <module>
+  File ""<stdin>"", line 15, in check
+AssertionError
+"
+deepseek-research:latest,HumanEval/132,is_nested,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/133,sum_squares,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/134,check_if_last_char_is_a_letter,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/135,can_arrange,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/136,largest_smallest_integers,completed,stop,1553,PASS,0.322,All official tests passed.
+deepseek-research:latest,HumanEval/137,compare_one,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/138,is_equal_to_sum_even,completed,stop,1558,PASS,0.298,All official tests passed.
+deepseek-research:latest,HumanEval/139,special_factorial,completed,stop,1992,PASS,0.335,All official tests passed.
+deepseek-research:latest,HumanEval/140,fix_spaces,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/141,file_name_check,completed,length,2048,PASS,0.312,All official tests passed.
+deepseek-research:latest,HumanEval/142,sum_squares,completed,stop,1985,PASS,0.324,All official tests passed.
+deepseek-research:latest,HumanEval/143,words_in_sentence,completed,stop,1643,PASS,0.323,All official tests passed.
+deepseek-research:latest,HumanEval/144,simplify,completed,length,2048,SYNTAX_ERROR,0.325,"  File ""<stdin>"", line 2
+    To solve this problem, we need to determine if the product of two fractions results in a whole number. The fractions are given as strings in the form ""numerator/denominator"". The goal is to check if the product of these two fractions is an integer.
+                                      ^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+"
+deepseek-research:latest,HumanEval/145,order_by_points,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/146,specialFilter,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/147,get_max_triples,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/148,bf,completed,length,2048,PASS,0.306,All official tests passed.
+deepseek-research:latest,HumanEval/149,sorted_list_sum,completed,stop,1319,PASS,0.299,All official tests passed.
+deepseek-research:latest,HumanEval/150,x_or_y,completed,stop,1206,PASS,0.313,All official tests passed.
+deepseek-research:latest,HumanEval/151,double_the_difference,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/152,compare,completed,stop,1288,PASS,0.303,All official tests passed.
+deepseek-research:latest,HumanEval/153,Strongest_Extension,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/154,cycpattern_check,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/155,even_odd_count,completed,stop,1132,PASS,0.285,All official tests passed.
+deepseek-research:latest,HumanEval/156,int_to_mini_roman,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/157,right_angle_triangle,completed,length,2048,PASS,0.323,All official tests passed.
+deepseek-research:latest,HumanEval/158,find_max,completed,stop,1751,PASS,0.324,All official tests passed.
+deepseek-research:latest,HumanEval/159,eat,completed,stop,1340,PASS,0.378,All official tests passed.
+deepseek-research:latest,HumanEval/160,do_algebra,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+deepseek-research:latest,HumanEval/161,solve,completed,stop,1954,PASS,0.318,All official tests passed.
+deepseek-research:latest,HumanEval/162,string_to_md5,completed,stop,803,PASS,0.346,All official tests passed.
+deepseek-research:latest,HumanEval/163,generate_integers,completed,length,2048,NO_CODE,0.0,No usable code in the saved completion.
+qwen3-research:latest,HumanEval/0,has_close_elements,completed,stop,41,SYNTAX_ERROR,0.349,"  File ""<stdin>"", line 12
+    for i in range(len(numbers)):\n            for j in range(i + 1, len(numbers)):\n                if abs(numbers[i] - numbers[j]) < threshold:\n                    return True\n        return False
+                                  ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/1,separate_paren_groups,completed,stop,107,PASS,0.404,All official tests passed.
+qwen3-research:latest,HumanEval/2,truncate_number,completed,stop,7,PASS,0.331,All official tests passed.
+qwen3-research:latest,HumanEval/3,below_zero,completed,stop,32,SYNTAX_ERROR,0.323,"  File ""<stdin>"", line 13
+    balance = 0\n        for op in operations:\n            balance += op\n            if balance < 0:\n                return True\n        return False
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/4,mean_absolute_deviation,completed,stop,28,SYNTAX_ERROR,0.35,"  File ""<stdin>"", line 13
+    mean = sum(numbers) / len(numbers)\n        return sum(abs(x - mean) for x in numbers) / len(numbers)
+                                       ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/5,intersperse,completed,stop,36,SYNTAX_ERROR,0.314,"  File ""<stdin>"", line 11
+    result = []\n    for i, num in enumerate(numbers):\n        result.append(num)\n        if i < len(numbers) - 1:\n            result.append(delimeter)\n    return result
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/6,parse_nested_parens,completed,stop,99,PASS,0.409,All official tests passed.
+qwen3-research:latest,HumanEval/7,filter_by_substring,completed,stop,13,PASS,0.357,All official tests passed.
+qwen3-research:latest,HumanEval/8,sum_product,completed,stop,26,FAIL_TEST,0.424,"Traceback (most recent call last):
+  File ""<stdin>"", line 30, in <module>
+  File ""<stdin>"", line 23, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/9,rolling_max,completed,stop,38,SYNTAX_ERROR,0.281,"  File ""<stdin>"", line 10
+    result = []\n        current_max = float('-inf')\n        for num in numbers:\n            current_max = max(current_max, num)\n            result.append(current_max)\n        return result
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/10,make_palindrome,completed,stop,49,PASS,0.315,All official tests passed.
+qwen3-research:latest,HumanEval/11,string_xor,completed,stop,36,SYNTAX_ERROR,0.325,"  File ""<stdin>"", line 10
+    result = []\n        for x, y in zip(a, b):\n            result.append('0' if x == y else '1')\n        return ''.join(result)
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/12,longest,completed,stop,57,SYNTAX_ERROR,0.269,"  File ""<stdin>"", line 14
+    if not strings:\n            return None\n        max_len = len(strings[0])\n        result = strings[0]\n        for s in strings[1:]:\n            if len(s) > max_len:\n                max_len = len(s)\n                result = s\n        return result
+                    ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/13,greatest_common_divisor,completed,stop,17,SYNTAX_ERROR,0.31,"  File ""<stdin>"", line 10
+    while b:\n        a, b = b, a % b\n    return a
+             ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/14,all_prefixes,completed,stop,34,PASS,0.398,All official tests passed.
+qwen3-research:latest,HumanEval/15,string_sequence,completed,stop,17,PASS,0.3,All official tests passed.
+qwen3-research:latest,HumanEval/16,count_distinct_characters,completed,stop,7,PASS,0.276,All official tests passed.
+qwen3-research:latest,HumanEval/17,parse_music,completed,stop,74,PASS,0.387,All official tests passed.
+qwen3-research:latest,HumanEval/18,how_many_times,completed,stop,67,PASS,0.32,All official tests passed.
+qwen3-research:latest,HumanEval/19,sort_numbers,completed,stop,104,PASS,0.345,All official tests passed.
+qwen3-research:latest,HumanEval/20,find_closest_elements,completed,stop,94,PASS,0.414,All official tests passed.
+qwen3-research:latest,HumanEval/21,rescale_to_unit,completed,stop,44,SYNTAX_ERROR,0.32,"  File ""<stdin>"", line 10
+    if not numbers:\n            return []\n        min_val = min(numbers)\n        max_val = max(numbers)\n        return [(x - min_val) / (max_val - min_val) for x in numbers]
+                    ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/22,filter_integers,completed,stop,14,PASS,0.325,All official tests passed.
+qwen3-research:latest,HumanEval/23,strlen,completed,stop,5,PASS,0.305,All official tests passed.
+qwen3-research:latest,HumanEval/24,largest_divisor,completed,stop,45,PASS,0.335,All official tests passed.
+qwen3-research:latest,HumanEval/25,factorize,completed,stop,71,PASS,0.346,All official tests passed.
+qwen3-research:latest,HumanEval/26,remove_duplicates,completed,stop,36,SYNTAX_ERROR,0.294,"  File ""<stdin>"", line 10
+    result = []\n        seen = set()\n        for num in numbers:\n            if num not in seen:\n                seen.add(num)\n                result.append(num)\n        return result
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/27,flip_case,completed,stop,6,PASS,0.319,All official tests passed.
+qwen3-research:latest,HumanEval/28,concatenate,completed,stop,6,PASS,0.33,All official tests passed.
+qwen3-research:latest,HumanEval/29,filter_by_prefix,completed,stop,13,PASS,0.39,All official tests passed.
+qwen3-research:latest,HumanEval/30,get_positive,completed,stop,14,PASS,0.323,All official tests passed.
+qwen3-research:latest,HumanEval/31,is_prime,completed,stop,75,SYNTAX_ERROR,0.356,"  File ""<stdin>"", line 20
+    if n <= 1:\n            return False\n        if n == 2:\n            return True\n        if n % 2 == 0:\n            return False\n        for i in range(3, int(n**0.5) + 1, 2):\n            if n % i == 0:\n                return False\n        return True
+               ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/32,find_zero,completed,stop,147,FAIL_TEST,0.364,"Traceback (most recent call last):
+  File ""<stdin>"", line 57, in <module>
+  File ""<stdin>"", line 53, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/33,sort_third,completed,stop,84,PASS,0.293,All official tests passed.
+qwen3-research:latest,HumanEval/34,unique,completed,stop,6,PASS,0.306,All official tests passed.
+qwen3-research:latest,HumanEval/35,max_element,completed,stop,5,PASS,0.296,All official tests passed.
+qwen3-research:latest,HumanEval/36,fizz_buzz,completed,stop,55,PASS,0.271,All official tests passed.
+qwen3-research:latest,HumanEval/37,sort_even,completed,stop,44,PASS,0.295,All official tests passed.
+qwen3-research:latest,HumanEval/38,decode_cyclic,completed,stop,90,SYNTAX_ERROR,0.313,"  File ""<stdin>"", line 18
+    groups = [s[(3 * i):min((3 * i + 3), len(s))] for i in range((len(s) + 2) // 3)]\n        # reverse cycle elements in each group. Unless group has fewer elements than 3.\n        groups = [(group[-1:] + group[:-1]) if len(group) == 3 else group for group in groups]\n        return """".join(groups)
+                                                                                     ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/39,prime_fib,completed,stop,115,PASS,0.325,All official tests passed.
+qwen3-research:latest,HumanEval/40,triples_sum_to_zero,completed,stop,66,PASS,0.333,All official tests passed.
+qwen3-research:latest,HumanEval/41,car_race_collision,completed,stop,14,PASS,0.329,All official tests passed.
+qwen3-research:latest,HumanEval/42,incr_list,completed,stop,12,PASS,0.312,All official tests passed.
+qwen3-research:latest,HumanEval/43,pairs_sum_to_zero,completed,stop,38,PASS,0.326,All official tests passed.
+qwen3-research:latest,HumanEval/44,change_base,completed,stop,31,SYNTAX_ERROR,0.302,"  File ""<stdin>"", line 14
+    result = ''\n        while x > 0:\n            result = str(x % base) + result\n            x //= base\n        return result
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/45,triangle_area,completed,stop,10,PASS,0.325,All official tests passed.
+qwen3-research:latest,HumanEval/46,fib4,completed,stop,97,FAIL_TEST,0.299,"Traceback (most recent call last):
+  File ""<stdin>"", line 26, in <module>
+  File ""<stdin>"", line 19, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/47,median,completed,stop,54,SYNTAX_ERROR,0.287,"  File ""<stdin>"", line 10
+    l.sort()\n        n = len(l)\n        if n % 2 == 1:\n            return l[n // 2]\n        else:\n            return (l[n // 2 - 1] + l[n // 2]) / 2
+             ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/48,is_palindrome,completed,stop,8,PASS,0.328,All official tests passed.
+qwen3-research:latest,HumanEval/49,modp,completed,stop,20,FAIL_TEST,0.337,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 25, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/50,decode_shift,completed,stop,34,PASS,0.375,All official tests passed.
+qwen3-research:latest,HumanEval/51,remove_vowels,completed,stop,19,PASS,0.333,All official tests passed.
+qwen3-research:latest,HumanEval/52,below_threshold,completed,stop,11,PASS,0.331,All official tests passed.
+qwen3-research:latest,HumanEval/53,add,completed,stop,6,PASS,0.32,All official tests passed.
+qwen3-research:latest,HumanEval/54,same_chars,completed,stop,11,FAIL_TEST,0.307,"Traceback (most recent call last):
+  File ""<stdin>"", line 37, in <module>
+  File ""<stdin>"", line 27, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/55,fib,completed,stop,39,PASS,0.348,All official tests passed.
+qwen3-research:latest,HumanEval/56,correct_bracketing,completed,stop,51,SYNTAX_ERROR,0.311,"  File ""<stdin>"", line 16
+    balance = 0\n        for bracket in brackets:\n            if bracket == '<':\n                balance += 1\n            else:\n                balance -= 1\n            if balance < 0:\n                return False\n        return balance == 0
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/57,monotonic,completed,stop,53,PASS,0.327,All official tests passed.
+qwen3-research:latest,HumanEval/58,common,completed,stop,12,PASS,0.326,All official tests passed.
+qwen3-research:latest,HumanEval/59,largest_prime_factor,completed,stop,88,SYNTAX_ERROR,0.331,"  File ""<stdin>"", line 10
+    largest_prime = -1\n        while n % 2 == 0:\n            largest_prime = 2\n            n //= 2\n        i = 3\n        while i * i <= n:\n            while n % i == 0:\n                largest_prime = i\n                n //= i\n            i += 2\n        if n > 1:\n            largest_prime = n\n        return largest_prime
+                       ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/60,sum_to_n,completed,stop,13,PASS,0.331,All official tests passed.
+qwen3-research:latest,HumanEval/61,correct_bracketing,completed,stop,61,PASS,0.326,All official tests passed.
+qwen3-research:latest,HumanEval/62,derivative,completed,stop,25,PASS,0.304,All official tests passed.
+qwen3-research:latest,HumanEval/63,fibfib,completed,stop,86,PASS,0.287,All official tests passed.
+qwen3-research:latest,HumanEval/64,vowels_count,completed,stop,78,PASS,0.317,All official tests passed.
+qwen3-research:latest,HumanEval/65,circular_shift,completed,stop,50,FAIL_TEST,0.33,"Traceback (most recent call last):
+  File ""<stdin>"", line 23, in <module>
+  File ""<stdin>"", line 14, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/66,digitSum,completed,stop,15,PASS,0.299,All official tests passed.
+qwen3-research:latest,HumanEval/67,fruit_distribution,completed,stop,25,PASS,0.314,All official tests passed.
+qwen3-research:latest,HumanEval/68,pluck,completed,stop,90,PASS,0.313,All official tests passed.
+qwen3-research:latest,HumanEval/69,search,completed,stop,38,FAIL_TEST,0.311,"Traceback (most recent call last):
+  File ""<stdin>"", line 44, in <module>
+  File ""<stdin>"", line 32, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/70,strange_sort_list,completed,stop,64,PASS,0.306,All official tests passed.
+qwen3-research:latest,HumanEval/71,triangle_area,completed,stop,86,PASS,0.316,All official tests passed.
+qwen3-research:latest,HumanEval/72,will_it_fly,completed,stop,14,PASS,0.335,All official tests passed.
+qwen3-research:latest,HumanEval/73,smallest_change,completed,stop,51,PASS,0.344,All official tests passed.
+qwen3-research:latest,HumanEval/74,total_match,completed,stop,51,PASS,0.345,All official tests passed.
+qwen3-research:latest,HumanEval/75,is_multiply_prime,completed,stop,91,PASS,0.351,All official tests passed.
+qwen3-research:latest,HumanEval/76,is_simple_power,completed,stop,44,FAIL_TEST,0.339,"Traceback (most recent call last):
+  File ""<stdin>"", line 28, in <module>
+  File ""<stdin>"", line 24, in check
+AssertionError: This prints if this assert fails 2 (also good for debugging!)
+"
+qwen3-research:latest,HumanEval/77,iscube,completed,stop,62,PASS,0.356,All official tests passed.
+qwen3-research:latest,HumanEval/78,hex_key,completed,stop,41,PASS,0.401,All official tests passed.
+qwen3-research:latest,HumanEval/79,decimal_to_binary,completed,stop,25,PASS,0.331,All official tests passed.
+qwen3-research:latest,HumanEval/80,is_happy,completed,stop,37,PASS,0.382,All official tests passed.
+qwen3-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,143,PASS,0.387,All official tests passed.
+qwen3-research:latest,HumanEval/82,prime_length,completed,stop,59,PASS,0.378,All official tests passed.
+qwen3-research:latest,HumanEval/83,starts_one_ends,completed,stop,29,FAIL_TEST,0.363,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 10, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/84,solve,completed,stop,21,PASS,0.348,All official tests passed.
+qwen3-research:latest,HumanEval/85,add,completed,stop,28,FAIL_TEST,0.337,"Traceback (most recent call last):
+  File ""<stdin>"", line 23, in <module>
+  File ""<stdin>"", line 14, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/86,anti_shuffle,completed,stop,25,PASS,0.353,All official tests passed.
+qwen3-research:latest,HumanEval/87,get_row,completed,stop,64,PASS,0.344,All official tests passed.
+qwen3-research:latest,HumanEval/88,sort_array,completed,stop,30,RUNTIME_ERROR,0.366,"Traceback (most recent call last):
+  File ""<stdin>"", line 36, in <module>
+  File ""<stdin>"", line 23, in check
+  File ""<stdin>"", line 17, in sort_array
+IndexError: list index out of range
+"
+qwen3-research:latest,HumanEval/89,encrypt,completed,stop,53,PASS,0.405,All official tests passed.
+qwen3-research:latest,HumanEval/90,next_smallest,completed,stop,49,PASS,0.391,All official tests passed.
+qwen3-research:latest,HumanEval/91,is_bored,completed,stop,103,FAIL_TEST,0.371,"Traceback (most recent call last):
+  File ""<stdin>"", line 30, in <module>
+  File ""<stdin>"", line 18, in check
+AssertionError: Test 1
+"
+qwen3-research:latest,HumanEval/92,any_int,completed,stop,46,FAIL_TEST,0.367,"Traceback (most recent call last):
+  File ""<stdin>"", line 40, in <module>
+  File ""<stdin>"", line 27, in check
+AssertionError: This prints if this assert fails 3 (good for debugging!)
+"
+qwen3-research:latest,HumanEval/93,encode,completed,stop,135,FAIL_TEST,0.369,"Traceback (most recent call last):
+  File ""<stdin>"", line 33, in <module>
+  File ""<stdin>"", line 23, in check
+AssertionError: This prints if this assert fails 1 (good for debugging!)
+"
+qwen3-research:latest,HumanEval/94,skjkasdkd,completed,stop,108,PASS,0.344,All official tests passed.
+qwen3-research:latest,HumanEval/95,check_dict_case,completed,stop,47,SYNTAX_ERROR,0.349,"  File ""<stdin>"", line 14
+    if not dict:\n            return False\n\n        keys = list(dict.keys())\n        lower = all(key.islower() for key in keys)\n        upper = all(key.isupper() for key in keys)\n\n        return lower or upper
+                 ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/96,count_up_to,completed,stop,96,FAIL_TEST,0.392,"Traceback (most recent call last):
+  File ""<stdin>"", line 33, in <module>
+  File ""<stdin>"", line 20, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/97,multiply,completed,stop,21,PASS,0.373,All official tests passed.
+qwen3-research:latest,HumanEval/98,count_upper,completed,stop,29,PASS,0.387,All official tests passed.
+qwen3-research:latest,HumanEval/99,closest_integer,completed,stop,48,FAIL_TEST,0.369,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 13, in check
+AssertionError: Test 2
+"
+qwen3-research:latest,HumanEval/100,make_a_pile,completed,stop,43,PASS,0.359,All official tests passed.
+qwen3-research:latest,HumanEval/101,words_string,completed,stop,9,PASS,0.356,All official tests passed.
+qwen3-research:latest,HumanEval/102,choose_num,completed,stop,51,PASS,0.35,All official tests passed.
+qwen3-research:latest,HumanEval/103,rounded_avg,completed,stop,73,FAIL_TEST,0.34,"Traceback (most recent call last):
+  File ""<stdin>"", line 31, in <module>
+  File ""<stdin>"", line 17, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/104,unique_digits,completed,stop,33,PASS,0.323,All official tests passed.
+qwen3-research:latest,HumanEval/105,by_length,completed,stop,70,SYNTAX_ERROR,0.346,"  File ""<stdin>"", line 6
+    return [""One"", ""Two"", ""Three"", ""Four"", ""Five"", ""Six"", ""Seven"", ""Eight"", ""Nine""][x-1] for x in filtered]
+                                                                                                          ^
+SyntaxError: unmatched ']'
+"
+qwen3-research:latest,HumanEval/106,f,completed,stop,88,PASS,0.378,All official tests passed.
+qwen3-research:latest,HumanEval/107,even_odd_palindrome,completed,stop,83,PASS,0.323,All official tests passed.
+qwen3-research:latest,HumanEval/108,count_nums,completed,stop,90,FAIL_TEST,0.354,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 25, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/109,move_one_ball,completed,stop,52,PASS,0.355,All official tests passed.
+qwen3-research:latest,HumanEval/110,exchange,completed,stop,66,PASS,0.364,All official tests passed.
+qwen3-research:latest,HumanEval/111,histogram,completed,stop,51,PASS,0.36,All official tests passed.
+qwen3-research:latest,HumanEval/112,reverse_delete,completed,stop,28,SYNTAX_ERROR,0.326,"  File ""<stdin>"", line 13
+    s = ''.join(ch for ch in s if ch not in c)\n        return (s, s == s[::-1])
+                                               ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/113,odd_count,completed,stop,99,PASS,0.312,All official tests passed.
+qwen3-research:latest,HumanEval/114,minSubArraySum,completed,stop,57,PASS,0.401,All official tests passed.
+qwen3-research:latest,HumanEval/115,max_fill,completed,stop,36,FAIL_TEST,0.314,"Traceback (most recent call last):
+  File ""<stdin>"", line 23, in <module>
+  File ""<stdin>"", line 19, in check
+AssertionError: Error
+"
+qwen3-research:latest,HumanEval/116,sort_array,completed,stop,25,PASS,0.352,All official tests passed.
+qwen3-research:latest,HumanEval/117,select_words,completed,stop,70,PASS,0.326,All official tests passed.
+qwen3-research:latest,HumanEval/118,get_closest_vowel,completed,stop,66,FAIL_TEST,0.336,"Traceback (most recent call last):
+  File ""<stdin>"", line 32, in <module>
+  File ""<stdin>"", line 16, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/119,match_parens,completed,stop,103,FAIL_TEST,0.339,"Traceback (most recent call last):
+  File ""<stdin>"", line 33, in <module>
+  File ""<stdin>"", line 15, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/120,maximum,completed,stop,13,FAIL_TEST,0.365,"Traceback (most recent call last):
+  File ""<stdin>"", line 48, in <module>
+  File ""<stdin>"", line 32, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/121,solution,completed,stop,28,FAIL_TEST,0.347,"Traceback (most recent call last):
+  File ""<stdin>"", line 28, in <module>
+  File ""<stdin>"", line 16, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/122,add_elements,completed,stop,30,PASS,0.35,All official tests passed.
+qwen3-research:latest,HumanEval/123,get_odd_collatz,completed,stop,78,PASS,0.317,All official tests passed.
+qwen3-research:latest,HumanEval/124,valid_date,completed,stop,203,PASS,0.329,All official tests passed.
+qwen3-research:latest,HumanEval/125,split_words,completed,stop,68,FAIL_TEST,0.341,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 17, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/126,is_sorted,completed,stop,40,RUNTIME_ERROR,0.345,"Traceback (most recent call last):
+  File ""<stdin>"", line 41, in <module>
+  File ""<stdin>"", line 29, in check
+  File ""<stdin>"", line 18, in is_sorted
+IndexError: list index out of range
+"
+qwen3-research:latest,HumanEval/127,intersection,completed,stop,97,SYNTAX_ERROR,0.321,"  File ""<stdin>"", line 22
+    start = max(interval1[0], interval2[0])\n        end = min(interval1[1], interval2[1])\n        if start > end:\n            return ""NO""\n        length = end - start\n        if length < 2:\n            return ""NO""\n        for i in range(2, int(length**0.5) + 1):\n            if length % i == 0:\n                return ""NO""\n        return ""YES""
+                                            ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/128,prod_signs,completed,stop,74,PASS,0.296,All official tests passed.
+qwen3-research:latest,HumanEval/129,minPath,completed,stop,199,FAIL_TEST,0.307,"Traceback (most recent call last):
+  File ""<stdin>"", line 43, in <module>
+  File ""<stdin>"", line 30, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/130,tri,completed,stop,120,RUNTIME_ERROR,0.297,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 20, in check
+  File ""<stdin>"", line 13, in tri
+IndexError: list index out of range
+"
+qwen3-research:latest,HumanEval/131,digits,completed,stop,57,SYNTAX_ERROR,0.282,"  File ""<stdin>"", line 10
+    product = 1\n        has_odd = False\n        for digit in str(n):\n            d = int(digit)\n            if d % 2 == 1:\n                product *= d\n                has_odd = True\n        return product if has_odd else 0
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/132,is_nested,completed,stop,67,FAIL_TEST,0.287,"Traceback (most recent call last):
+  File ""<stdin>"", line 36, in <module>
+  File ""<stdin>"", line 26, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/133,sum_squares,completed,stop,25,PASS,0.362,All official tests passed.
+qwen3-research:latest,HumanEval/134,check_if_last_char_is_a_letter,completed,stop,58,FAIL_TEST,0.322,"Traceback (most recent call last):
+  File ""<stdin>"", line 29, in <module>
+  File ""<stdin>"", line 16, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/135,can_arrange,completed,stop,36,SYNTAX_ERROR,0.317,"  File ""<stdin>"", line 12
+    for i in range(1, len(arr)):\n            if arr[i] < arr[i-1]:\n                return i\n        return -1
+                                 ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/136,largest_smallest_integers,completed,stop,59,SYNTAX_ERROR,0.302,"  File ""<stdin>"", line 14
+    neg = [x for x in lst if x < 0]\n        pos = [x for x in lst if x > 0]\n        a = max(neg) if neg else None\n        b = min(pos) if pos else None\n        return a, b
+                                    ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/137,compare_one,completed,stop,80,PASS,0.324,All official tests passed.
+qwen3-research:latest,HumanEval/138,is_equal_to_sum_even,completed,stop,27,FAIL_TEST,0.292,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 15, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/139,special_factorial,completed,stop,64,PASS,0.3,All official tests passed.
+qwen3-research:latest,HumanEval/140,fix_spaces,completed,stop,112,PASS,0.317,All official tests passed.
+qwen3-research:latest,HumanEval/141,file_name_check,completed,stop,104,PASS,0.348,All official tests passed.
+qwen3-research:latest,HumanEval/142,sum_squares,completed,stop,61,FAIL_TEST,0.3,"Traceback (most recent call last):
+  File ""<stdin>"", line 33, in <module>
+  File ""<stdin>"", line 17, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/143,words_in_sentence,completed,stop,78,PASS,0.316,All official tests passed.
+qwen3-research:latest,HumanEval/144,simplify,completed,stop,12,RUNTIME_ERROR,0.326,"Traceback (most recent call last):
+  File ""<stdin>"", line 38, in <module>
+  File ""<stdin>"", line 19, in check
+  File ""<stdin>"", line 14, in simplify
+TypeError: can't multiply sequence by non-int of type 'str'
+"
+qwen3-research:latest,HumanEval/145,order_by_points,completed,stop,32,FAIL_TEST,0.321,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 8, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/146,specialFilter,completed,stop,86,PASS,0.342,All official tests passed.
+qwen3-research:latest,HumanEval/147,get_max_triples,completed,stop,95,PASS,0.38,All official tests passed.
+qwen3-research:latest,HumanEval/148,bf,completed,stop,112,PASS,0.356,All official tests passed.
+qwen3-research:latest,HumanEval/149,sorted_list_sum,completed,stop,43,PASS,0.39,All official tests passed.
+qwen3-research:latest,HumanEval/150,x_or_y,completed,stop,53,PASS,0.344,All official tests passed.
+qwen3-research:latest,HumanEval/151,double_the_difference,completed,stop,38,PASS,0.319,All official tests passed.
+qwen3-research:latest,HumanEval/152,compare,completed,stop,32,PASS,0.326,All official tests passed.
+qwen3-research:latest,HumanEval/153,Strongest_Extension,completed,stop,81,FAIL_TEST,0.328,"Traceback (most recent call last):
+  File ""<stdin>"", line 27, in <module>
+  File ""<stdin>"", line 17, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/154,cycpattern_check,completed,stop,35,PASS,0.325,All official tests passed.
+qwen3-research:latest,HumanEval/155,even_odd_count,completed,stop,33,PASS,0.359,All official tests passed.
+qwen3-research:latest,HumanEval/156,int_to_mini_roman,completed,stop,143,PASS,0.324,All official tests passed.
+qwen3-research:latest,HumanEval/157,right_angle_triangle,completed,stop,37,PASS,0.373,All official tests passed.
+qwen3-research:latest,HumanEval/158,find_max,completed,stop,22,FAIL_TEST,0.365,"Traceback (most recent call last):
+  File ""<stdin>"", line 23, in <module>
+  File ""<stdin>"", line 9, in check
+AssertionError: t2
+"
+qwen3-research:latest,HumanEval/159,eat,completed,stop,38,PASS,0.366,All official tests passed.
+qwen3-research:latest,HumanEval/160,do_algebra,completed,stop,29,FAIL_TEST,0.329,"Traceback (most recent call last):
+  File ""<stdin>"", line 41, in <module>
+  File ""<stdin>"", line 32, in check
+AssertionError
+"
+qwen3-research:latest,HumanEval/161,solve,completed,stop,44,PASS,0.346,All official tests passed.
+qwen3-research:latest,HumanEval/162,string_to_md5,completed,stop,23,SYNTAX_ERROR,0.321,"  File ""<stdin>"", line 9
+    import hashlib\n\n        if not text:\n            return None\n        return hashlib.md5(text.encode()).hexdigest()
+                   ^
+SyntaxError: unexpected character after line continuation character
+"
+qwen3-research:latest,HumanEval/163,generate_integers,completed,stop,40,FAIL_TEST,0.325,"Traceback (most recent call last):
+  File ""<stdin>"", line 27, in <module>
+  File ""<stdin>"", line 17, in check
+AssertionError: Test 1
+"
+llama-research:latest,HumanEval/0,has_close_elements,completed,stop,42,SYNTAX_ERROR,0.32,"  File ""<stdin>"", line 12
+    sorted_numbers = sorted(numbers)\n    for i in range(1, len(sorted_numbers)):\n        if abs(sorted_numbers[i] - sorted_numbers[i - 1]) < threshold:\n            return True\n    return False
+                                     ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/1,separate_paren_groups,completed,stop,86,PASS,0.347,All official tests passed.
+llama-research:latest,HumanEval/2,truncate_number,completed,stop,10,SYNTAX_ERROR,0.353,"  File ""<stdin>"", line 12
+    number = int(number)\n    return number - number
+                         ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/3,below_zero,completed,stop,29,SYNTAX_ERROR,0.314,"  File ""<stdin>"", line 13
+    balance = 0\n    for operation in operations:\n        balance += operation\n        if balance < 0:\n            return True\n    return False
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/4,mean_absolute_deviation,completed,stop,29,RUNTIME_ERROR,0.35,"Traceback (most recent call last):
+  File ""<stdin>"", line 30, in <module>
+  File ""<stdin>"", line 24, in check
+TypeError: unsupported operand type(s) for -: 'NoneType' and 'float'
+"
+llama-research:latest,HumanEval/5,intersperse,completed,stop,39,SYNTAX_ERROR,0.312,"  File ""<stdin>"", line 11
+    numbers.insert(1, delimeter)\n    result = numbers[::2]\n    for i in range(1, len(numbers), 2):\n        result.insert(i, delimeter)\n    return result
+                                 ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/6,parse_nested_parens,completed,stop,90,PASS,0.387,All official tests passed.
+llama-research:latest,HumanEval/7,filter_by_substring,completed,stop,13,PASS,0.388,All official tests passed.
+llama-research:latest,HumanEval/8,sum_product,completed,stop,38,PASS,0.375,All official tests passed.
+llama-research:latest,HumanEval/9,rolling_max,completed,stop,41,SYNTAX_ERROR,0.328,"  File ""<stdin>"", line 10
+    max_so_far = float('-inf')\n    result = []\n\n    for num in numbers:\n        if num >= max_so_far:\n            max_so_far = num\n        result.append(max_so_far)\n\n    return result
+                               ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/10,make_palindrome,completed,stop,62,FAIL_TEST,0.346,"Traceback (most recent call last):
+  File ""<stdin>"", line 33, in <module>
+  File ""<stdin>"", line 27, in check
+AssertionError
+"
+llama-research:latest,HumanEval/11,string_xor,completed,stop,53,FAIL_TEST,0.413,"Traceback (most recent call last):
+  File ""<stdin>"", line 26, in <module>
+  File ""<stdin>"", line 21, in check
+AssertionError
+"
+llama-research:latest,HumanEval/12,longest,completed,stop,11,FAIL_TEST,0.383,"Traceback (most recent call last):
+  File ""<stdin>"", line 30, in <module>
+  File ""<stdin>"", line 26, in check
+AssertionError
+"
+llama-research:latest,HumanEval/13,greatest_common_divisor,completed,stop,35,PASS,0.319,All official tests passed.
+llama-research:latest,HumanEval/14,all_prefixes,completed,stop,34,PASS,0.358,All official tests passed.
+llama-research:latest,HumanEval/15,string_sequence,completed,stop,14,PASS,0.382,All official tests passed.
+llama-research:latest,HumanEval/16,count_distinct_characters,completed,stop,8,PASS,0.317,All official tests passed.
+llama-research:latest,HumanEval/17,parse_music,completed,stop,55,PASS,0.364,All official tests passed.
+llama-research:latest,HumanEval/18,how_many_times,completed,stop,72,FAIL_TEST,0.319,"Traceback (most recent call last):
+  File ""<stdin>"", line 29, in <module>
+  File ""<stdin>"", line 25, in check
+AssertionError
+"
+llama-research:latest,HumanEval/19,sort_numbers,completed,stop,102,PASS,0.394,All official tests passed.
+llama-research:latest,HumanEval/20,find_closest_elements,completed,stop,115,SYNTAX_ERROR,0.301,"  File ""<stdin>"", line 12
+    sorted_numbers = sorted(numbers)\n    min_diff = float('inf')\n    closest_pair = (sorted_numbers[0], sorted_numbers[0])\n\n    for i in range(len(sorted_numbers) - 1):\n        diff = sorted_numbers[i + 1] - sorted_numbers[i]\n        if diff < min_diff:\n            min_diff = diff\n            closest_pair = (sorted_numbers[i], sorted_numbers[i + 1])\n\n    if closest_pair[0] == closest_pair[1]:\n        return (closest_pair[0], closest_pair[0])\n    else:\n        return closest_pair
+                                     ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/21,rescale_to_unit,completed,stop,33,SYNTAX_ERROR,0.328,"  File ""<stdin>"", line 10
+    min_val = min(numbers)\n    max_val = max(numbers)\n    return [(x - min_val) / (max_val - min_val) for x in numbers]
+                           ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/22,filter_integers,completed,stop,14,PASS,0.372,All official tests passed.
+llama-research:latest,HumanEval/23,strlen,completed,stop,5,PASS,0.31,All official tests passed.
+llama-research:latest,HumanEval/24,largest_divisor,completed,stop,40,PASS,0.331,All official tests passed.
+llama-research:latest,HumanEval/25,factorize,completed,stop,70,PASS,0.408,All official tests passed.
+llama-research:latest,HumanEval/26,remove_duplicates,completed,stop,32,SYNTAX_ERROR,0.365,"  File ""<stdin>"", line 10
+    seen = set()\n    result = []\n    for num in numbers:\n        if num not in seen:\n            seen.add(num)\n            result.append(num)\n    return result
+                 ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/27,flip_case,completed,stop,13,PASS,0.34,All official tests passed.
+llama-research:latest,HumanEval/28,concatenate,completed,stop,6,PASS,0.377,All official tests passed.
+llama-research:latest,HumanEval/29,filter_by_prefix,completed,stop,13,PASS,0.391,All official tests passed.
+llama-research:latest,HumanEval/30,get_positive,completed,stop,14,PASS,0.317,All official tests passed.
+llama-research:latest,HumanEval/31,is_prime,completed,stop,89,PASS,0.31,All official tests passed.
+llama-research:latest,HumanEval/32,find_zero,completed,stop,233,RUNTIME_ERROR,0.37,"Traceback (most recent call last):
+  File ""<stdin>"", line 56, in <module>
+  File ""<stdin>"", line 51, in check
+  File ""<stdin>"", line 20, in find_zero
+IndexError: list index out of range
+"
+llama-research:latest,HumanEval/33,sort_third,completed,stop,82,FAIL_TEST,0.307,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 15, in check
+AssertionError
+"
+llama-research:latest,HumanEval/34,unique,completed,stop,5,FAIL_TEST,0.311,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 16, in check
+AssertionError
+"
+llama-research:latest,HumanEval/35,max_element,completed,stop,10,FAIL_TEST,0.332,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 18, in check
+AssertionError
+"
+llama-research:latest,HumanEval/36,fizz_buzz,completed,stop,40,SYNTAX_ERROR,0.339,"  File ""<stdin>"", line 12
+    count = 0\n    for i in range(n):\n        if i % 11 == 0 or i % 13 == 0:\n            count += str(i).count('7')
+              ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/37,sort_even,completed,stop,26,RUNTIME_ERROR,0.348,"Traceback (most recent call last):
+  File ""<stdin>"", line 26, in <module>
+  File ""<stdin>"", line 20, in check
+  File ""<stdin>"", line 12, in sort_even
+TypeError: cannot unpack non-iterable int object
+"
+llama-research:latest,HumanEval/38,decode_cyclic,completed,stop,80,PASS,0.422,All official tests passed.
+llama-research:latest,HumanEval/39,prime_fib,completed,stop,121,PASS,0.354,All official tests passed.
+llama-research:latest,HumanEval/40,triples_sum_to_zero,completed,stop,68,PASS,0.357,All official tests passed.
+llama-research:latest,HumanEval/41,car_race_collision,completed,stop,19,FAIL_TEST,0.33,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 12, in check
+AssertionError
+"
+llama-research:latest,HumanEval/42,incr_list,completed,stop,12,PASS,0.3,All official tests passed.
+llama-research:latest,HumanEval/43,pairs_sum_to_zero,completed,stop,38,PASS,0.339,All official tests passed.
+llama-research:latest,HumanEval/44,change_base,completed,stop,60,PASS,0.323,All official tests passed.
+llama-research:latest,HumanEval/45,triangle_area,completed,stop,8,PASS,0.316,All official tests passed.
+llama-research:latest,HumanEval/46,fib4,completed,stop,85,SYNTAX_ERROR,0.306,"  File ""<stdin>"", line 18
+    if n <= 1:\n        return 0\n    elif n == 2:\n        return 2\n    else:\n        a, b, c, d = 0, 0, 2, 0\n        for _ in range(3, n + 1):\n            a, b, c, d = b, c, d, a + b + c + d\n        return d
+               ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/47,median,completed,stop,57,SYNTAX_ERROR,0.313,"  File ""<stdin>"", line 10
+    sorted_l = sorted(l)\n    n = len(sorted_l)\n    if n % 2 == 1:\n        return sorted_l[n // 2]\n    else:\n        return (sorted_l[n // 2 - 1] + sorted_l[n // 2]) / 2
+                         ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/48,is_palindrome,completed,stop,8,PASS,0.335,All official tests passed.
+llama-research:latest,HumanEval/49,modp,completed,stop,22,FAIL_TEST,0.323,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 13, in check
+AssertionError
+"
+llama-research:latest,HumanEval/50,decode_shift,completed,stop,44,PASS,0.38,All official tests passed.
+llama-research:latest,HumanEval/51,remove_vowels,completed,stop,27,SYNTAX_ERROR,0.34,"  File ""<stdin>"", line 19
+    vowels = 'aeiouAEIOU'\n    return ''.join([char for char in text if char not in vowels])
+                          ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/52,below_threshold,completed,stop,10,FAIL_TEST,0.333,"Traceback (most recent call last):
+  File ""<stdin>"", line 27, in <module>
+  File ""<stdin>"", line 18, in check
+AssertionError
+"
+llama-research:latest,HumanEval/53,add,completed,stop,5,PASS,0.345,All official tests passed.
+llama-research:latest,HumanEval/54,same_chars,completed,stop,10,FAIL_TEST,0.288,"Traceback (most recent call last):
+  File ""<stdin>"", line 37, in <module>
+  File ""<stdin>"", line 27, in check
+AssertionError
+"
+llama-research:latest,HumanEval/55,fib,completed,stop,26,SYNTAX_ERROR,0.365,"  File ""<stdin>"", line 12
+    if n <= 1:\n        return n\n    else:\n        return fib(n-1) + fib(n-2)
+               ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/56,correct_bracketing,completed,stop,56,PASS,0.309,All official tests passed.
+llama-research:latest,HumanEval/57,monotonic,completed,stop,41,PASS,0.304,All official tests passed.
+llama-research:latest,HumanEval/58,common,completed,stop,30,SYNTAX_ERROR,0.325,"  File ""<stdin>"", line 11
+    set1 = set(l1)\n    set2 = set(l2)\n    common_elements = set1 & set2\n    return sorted(list(common_elements))
+                   ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/59,largest_prime_factor,completed,stop,46,PASS,0.326,All official tests passed.
+llama-research:latest,HumanEval/60,sum_to_n,completed,stop,22,PASS,0.346,All official tests passed.
+llama-research:latest,HumanEval/61,correct_bracketing,completed,stop,56,PASS,0.336,All official tests passed.
+llama-research:latest,HumanEval/62,derivative,completed,stop,39,SYNTAX_ERROR,0.369,"  File ""<stdin>"", line 12
+    xs = [3, 1, 2, 4, 5]\n    return [i * (len(xs) - 1 - i) for i in range(len(xs))]
+                         ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/63,fibfib,completed,stop,84,PASS,0.337,All official tests passed.
+llama-research:latest,HumanEval/64,vowels_count,completed,stop,54,PASS,0.351,All official tests passed.
+llama-research:latest,HumanEval/65,circular_shift,completed,stop,37,FAIL_TEST,0.328,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 12, in check
+AssertionError
+"
+llama-research:latest,HumanEval/66,digitSum,completed,stop,13,SYNTAX_ERROR,0.338,"  File ""<stdin>"", line 15
+    ord(c) for c in s if c.isupper()
+           ^^^
+SyntaxError: invalid syntax
+"
+llama-research:latest,HumanEval/67,fruit_distribution,completed,stop,36,PASS,0.394,All official tests passed.
+llama-research:latest,HumanEval/68,pluck,completed,stop,63,RUNTIME_ERROR,0.31,"Traceback (most recent call last):
+  File ""<stdin>"", line 24, in <module>
+  File ""<stdin>"", line 10, in check
+  File ""<stdin>"", line 4, in pluck
+ValueError: 2 is not in list
+"
+llama-research:latest,HumanEval/69,search,completed,stop,82,PASS,0.328,All official tests passed.
+llama-research:latest,HumanEval/70,strange_sort_list,completed,stop,46,PASS,0.332,All official tests passed.
+llama-research:latest,HumanEval/71,triangle_area,completed,stop,52,SYNTAX_ERROR,0.366,"  File ""<stdin>"", line 13
+    s = (a + b + c) / 2\n        area = (s*(s-a)*(s-b)*(s-c)) ** 0.5\n        return round(area, 2) if area != 0 else -1
+                        ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/72,will_it_fly,completed,stop,23,PASS,0.319,All official tests passed.
+llama-research:latest,HumanEval/73,smallest_change,completed,stop,94,FAIL_TEST,0.35,"Traceback (most recent call last):
+  File ""<stdin>"", line 31, in <module>
+  File ""<stdin>"", line 18, in check
+AssertionError
+"
+llama-research:latest,HumanEval/74,total_match,completed,stop,71,PASS,0.342,All official tests passed.
+llama-research:latest,HumanEval/75,is_multiply_prime,completed,stop,109,FAIL_TEST,0.303,"Traceback (most recent call last):
+  File ""<stdin>"", line 33, in <module>
+  File ""<stdin>"", line 21, in check
+AssertionError
+"
+llama-research:latest,HumanEval/76,is_simple_power,completed,stop,17,SYNTAX_ERROR,0.326,"  File ""<stdin>"", line 14
+    import math\n\n    return math.log(x, n) % 1 == 0
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/77,iscube,completed,stop,15,SYNTAX_ERROR,0.373,"  File ""<stdin>"", line 15
+    import math\n\n    return math.isqrt(a) ** 3 == a
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/78,hex_key,completed,stop,34,FAIL_TEST,0.36,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 10, in check
+AssertionError: Second test error: 0
+"
+llama-research:latest,HumanEval/79,decimal_to_binary,completed,stop,31,SYNTAX_ERROR,0.367,"  File ""<stdin>"", line 14
+    bin_str = bin(decimal)[2:]\n    result = ""db"" + ""1"" * bin_str.count(""1"") + ""db""\n    return result
+                               ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/80,is_happy,completed,stop,38,FAIL_TEST,0.356,"Traceback (most recent call last):
+  File ""<stdin>"", line 18, in <module>
+  File ""<stdin>"", line 10, in check
+AssertionError: abcd
+"
+llama-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,251,SYNTAX_ERROR,0.39,"  File ""<stdin>"", line 27
+    if grades[0] > 3.7:\n        return ['A+'] * len(grades)\n    elif grades[0] > 3.3:\n        return ['A'] * len(grades)\n    elif grades[0] > 3.0:\n        return ['A-'] * len(grades)\n    elif grades[0] > 2.7:\n        return ['B+'] * len(grades)\n    elif grades[0] > 2.3:\n        return ['B'] * len(grades)\n    elif grades[0] > 2.0:\n        return ['B-'] * len(grades)\n    elif grades[0] > 1.7:\n        return ['C+'] * len(grades)\n    elif grades[0] > 1.3:\n        return ['C'] * len(grades)\n    elif grades[0] > 1.0:\n        return ['C-'] * len(grades)\n    elif grades[0] > 0.7:\n        return ['D+'] * len(grades)\n    elif grades[0] > 0.0:\n        return ['D'] * len(grades)\n    else:\n        return ['E'] * len(grades)
+                        ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/82,prime_length,completed,stop,65,PASS,0.388,All official tests passed.
+llama-research:latest,HumanEval/83,starts_one_ends,completed,stop,34,FAIL_TEST,0.366,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 9, in check
+AssertionError
+"
+llama-research:latest,HumanEval/84,solve,completed,stop,12,FAIL_TEST,0.338,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 9, in check
+AssertionError: Error
+"
+llama-research:latest,HumanEval/85,add,completed,stop,28,FAIL_TEST,0.323,"Traceback (most recent call last):
+  File ""<stdin>"", line 23, in <module>
+  File ""<stdin>"", line 17, in check
+AssertionError
+"
+llama-research:latest,HumanEval/86,anti_shuffle,completed,stop,23,PASS,0.339,All official tests passed.
+llama-research:latest,HumanEval/87,get_row,completed,stop,43,PASS,0.336,All official tests passed.
+llama-research:latest,HumanEval/88,sort_array,completed,stop,78,PASS,0.331,All official tests passed.
+llama-research:latest,HumanEval/89,encrypt,completed,stop,106,SYNTAX_ERROR,0.33,"  File ""<stdin>"", line 13
+    ord('a') + 2 * 2\n    ord('z') - 2 * 2\n    ord('A') + 2 * 2\n    ord('Z') - 2 * 2\n\n    s = ''.join(chr((ord(c) - 97 + 2 * 2) % 26 + 97) if c.islower() else chr((ord(c) - 65 + 2 * 2) % 26 + 65) for c in s)\n    return s
+                     ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/90,next_smallest,completed,stop,29,SYNTAX_ERROR,0.316,"  File ""<stdin>"", line 13
+    sorted_lst = sorted(lst)\n    if len(sorted_lst) < 2:\n        return None\n    else:\n        return sorted_lst[1]
+                             ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/91,is_bored,completed,stop,39,SYNTAX_ERROR,0.311,"  File ""<stdin>"", line 14
+    sentences = S.split('[.?!]')\n    boredoms = [s for s in sentences if s and s[0].lower() == 'i']\n    return len(boredoms)
+                                 ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/92,any_int,completed,stop,48,PASS,0.329,All official tests passed.
+llama-research:latest,HumanEval/93,encode,completed,stop,119,RUNTIME_ERROR,0.303,"Traceback (most recent call last):
+  File ""<stdin>"", line 26, in <module>
+  File ""<stdin>"", line 16, in check
+  File ""<stdin>"", line 10, in encode
+IndexError: string index out of range
+"
+llama-research:latest,HumanEval/94,skjkasdkd,completed,stop,90,PASS,0.318,All official tests passed.
+llama-research:latest,HumanEval/95,check_dict_case,completed,stop,55,SYNTAX_ERROR,0.327,"  File ""<stdin>"", line 14
+    if not dict:\n        return False\n    all_lower = all(isinstance(key, str) and key.islower() for key in dict.keys())\n    all_upper = all(isinstance(key, str) and key.isupper() for key in dict.keys())\n    return all_lower or all_upper
+                 ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/96,count_up_to,completed,stop,113,PASS,0.324,All official tests passed.
+llama-research:latest,HumanEval/97,multiply,completed,stop,22,PASS,0.352,All official tests passed.
+llama-research:latest,HumanEval/98,count_upper,completed,stop,44,PASS,0.329,All official tests passed.
+llama-research:latest,HumanEval/99,closest_integer,completed,stop,33,FAIL_TEST,0.351,"Traceback (most recent call last):
+  File ""<stdin>"", line 19, in <module>
+  File ""<stdin>"", line 11, in check
+AssertionError: Test 3
+"
+llama-research:latest,HumanEval/100,make_a_pile,completed,stop,63,FAIL_TEST,0.337,"Traceback (most recent call last):
+  File ""<stdin>"", line 26, in <module>
+  File ""<stdin>"", line 15, in check
+AssertionError: Test 3
+"
+llama-research:latest,HumanEval/101,words_string,completed,stop,15,SYNTAX_ERROR,0.365,"  File ""<stdin>"", line 11
+    s = s.replace("","", "" "")\n    words = s.split()\n    return words
+                            ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/102,choose_num,completed,stop,52,PASS,0.354,All official tests passed.
+llama-research:latest,HumanEval/103,rounded_avg,completed,stop,37,PASS,0.363,All official tests passed.
+llama-research:latest,HumanEval/104,unique_digits,completed,stop,31,RUNTIME_ERROR,0.373,"Traceback (most recent call last):
+  File ""<stdin>"", line 18, in <module>
+  File ""<stdin>"", line 8, in check
+  File ""<stdin>"", line 3, in unique_digits
+  File ""<stdin>"", line 3, in <genexpr>
+TypeError: not all arguments converted during string formatting
+"
+llama-research:latest,HumanEval/105,by_length,completed,stop,51,RUNTIME_ERROR,0.34,"Traceback (most recent call last):
+  File ""<stdin>"", line 41, in <module>
+  File ""<stdin>"", line 30, in check
+  File ""<stdin>"", line 24, in by_length
+KeyError: 8
+"
+llama-research:latest,HumanEval/106,f,completed,stop,47,FAIL_TEST,0.337,"Traceback (most recent call last):
+  File ""<stdin>"", line 13, in <module>
+  File ""<stdin>"", line 7, in check
+AssertionError
+"
+llama-research:latest,HumanEval/107,even_odd_palindrome,completed,stop,76,PASS,0.353,All official tests passed.
+llama-research:latest,HumanEval/108,count_nums,completed,stop,32,FAIL_TEST,0.319,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 9, in check
+AssertionError
+"
+llama-research:latest,HumanEval/109,move_one_ball,completed,stop,13,SYNTAX_ERROR,0.346,"  File ""<stdin>"", line 29
+    arr.sort()\n    return arr == sorted(arr, reverse=True)
+               ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/110,exchange,completed,stop,34,SYNTAX_ERROR,0.353,"  File ""<stdin>"", line 15
+    all_odd = all(num % 2 != 0 for num in lst1)\n    if all_odd:\n        return ""YES""\n    else:\n        return ""NO""
+                                                ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/111,histogram,completed,stop,58,PASS,0.344,All official tests passed.
+llama-research:latest,HumanEval/112,reverse_delete,completed,stop,18,SYNTAX_ERROR,0.351,"  File ""<stdin>"", line 13
+    s = s.replace(c, '')\n    return (s, s == s[::-1])
+                         ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/113,odd_count,completed,stop,64,FAIL_TEST,0.304,"Traceback (most recent call last):
+  File ""<stdin>"", line 21, in <module>
+  File ""<stdin>"", line 8, in check
+AssertionError: Test 1
+"
+llama-research:latest,HumanEval/114,minSubArraySum,completed,stop,45,SYNTAX_ERROR,0.342,"  File ""<stdin>"", line 10
+    min_sum = float('inf')\n    current_sum = 0\n\n    for num in nums:\n        current_sum = min(current_sum + num, num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum
+                           ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/115,max_fill,completed,stop,30,RUNTIME_ERROR,0.38,"Traceback (most recent call last):
+  File ""<stdin>"", line 22, in <module>
+  File ""<stdin>"", line 11, in check
+  File ""<stdin>"", line 4, in max_fill
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+"
+llama-research:latest,HumanEval/116,sort_array,completed,stop,25,PASS,0.377,All official tests passed.
+llama-research:latest,HumanEval/117,select_words,completed,stop,66,PASS,0.362,All official tests passed.
+llama-research:latest,HumanEval/118,get_closest_vowel,completed,stop,73,FAIL_TEST,0.393,"Traceback (most recent call last):
+  File ""<stdin>"", line 32, in <module>
+  File ""<stdin>"", line 13, in check
+AssertionError
+"
+llama-research:latest,HumanEval/119,match_parens,completed,stop,52,FAIL_TEST,0.342,"Traceback (most recent call last):
+  File ""<stdin>"", line 27, in <module>
+  File ""<stdin>"", line 9, in check
+AssertionError
+"
+llama-research:latest,HumanEval/120,maximum,completed,stop,6,FAIL_TEST,0.345,"Traceback (most recent call last):
+  File ""<stdin>"", line 48, in <module>
+  File ""<stdin>"", line 32, in check
+AssertionError
+"
+llama-research:latest,HumanEval/121,solution,completed,stop,29,PASS,0.355,All official tests passed.
+llama-research:latest,HumanEval/122,add_elements,completed,stop,24,SYNTAX_ERROR,0.331,"  File ""<stdin>"", line 16
+    arr = sorted(arr)[:k]\n    return sum(i for i in arr if len(str(i)) <= 2)
+                          ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/123,get_odd_collatz,completed,stop,83,PASS,0.358,All official tests passed.
+llama-research:latest,HumanEval/124,valid_date,completed,stop,143,PASS,0.318,All official tests passed.
+llama-research:latest,HumanEval/125,split_words,completed,stop,48,SYNTAX_ERROR,0.314,"  File ""<stdin>"", line 12
+    words = txt.split()\n    if not words:\n        words = txt.split(',')\n    if not words:\n        return sum(1 for i in range(ord('a'), ord('z')+1) if i % 2 != 0)
+                        ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/126,is_sorted,completed,stop,30,FAIL_TEST,0.326,"Traceback (most recent call last):
+  File ""<stdin>"", line 41, in <module>
+  File ""<stdin>"", line 36, in check
+AssertionError: This prints if this assert fails 7 (good for debugging!)
+"
+llama-research:latest,HumanEval/127,intersection,completed,stop,127,FAIL_TEST,0.319,"Traceback (most recent call last):
+  File ""<stdin>"", line 35, in <module>
+  File ""<stdin>"", line 23, in check
+AssertionError
+"
+llama-research:latest,HumanEval/128,prod_signs,completed,stop,72,PASS,0.347,All official tests passed.
+llama-research:latest,HumanEval/129,minPath,completed,stop,182,FAIL_TEST,0.319,"Traceback (most recent call last):
+  File ""<stdin>"", line 40, in <module>
+  File ""<stdin>"", line 24, in check
+AssertionError
+"
+llama-research:latest,HumanEval/130,tri,completed,stop,111,FAIL_TEST,0.365,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 20, in check
+AssertionError
+"
+llama-research:latest,HumanEval/131,digits,completed,stop,41,FAIL_TEST,0.333,"Traceback (most recent call last):
+  File ""<stdin>"", line 24, in <module>
+  File ""<stdin>"", line 20, in check
+AssertionError
+"
+llama-research:latest,HumanEval/132,is_nested,completed,stop,49,FAIL_TEST,0.329,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 15, in check
+AssertionError: This prints if this assert fails 1 (good for debugging!)
+"
+llama-research:latest,HumanEval/133,sum_squares,completed,stop,31,SYNTAX_ERROR,0.376,"  File ""<stdin>"", line 16
+    import math\n\n    result = 0\n    for num in lst:\n        num = math.ceil(num)\n        result += num ** 2\n    return result
+                ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/134,check_if_last_char_is_a_letter,completed,stop,27,SYNTAX_ERROR,0.358,"  File ""<stdin>"", line 15
+    txt = txt.rstrip()\n    return txt and txt[-1].isalpha() and not txt[:-1].split()[-1]
+                       ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/135,can_arrange,completed,stop,39,FAIL_TEST,0.366,"Traceback (most recent call last):
+  File ""<stdin>"", line 21, in <module>
+  File ""<stdin>"", line 11, in check
+AssertionError
+"
+llama-research:latest,HumanEval/136,largest_smallest_integers,completed,stop,92,PASS,0.351,All official tests passed.
+llama-research:latest,HumanEval/137,compare_one,completed,stop,112,FAIL_TEST,0.468,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 24, in check
+AssertionError
+"
+llama-research:latest,HumanEval/138,is_equal_to_sum_even,completed,stop,77,PASS,0.331,All official tests passed.
+llama-research:latest,HumanEval/139,special_factorial,completed,stop,37,RUNTIME_ERROR,0.387,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 11, in check
+  File ""<stdin>"", line 5, in special_factorial
+NameError: name 'math' is not defined. Did you forget to import 'math'?
+"
+llama-research:latest,HumanEval/140,fix_spaces,completed,stop,24,SYNTAX_ERROR,0.359,"  File ""<stdin>"", line 13
+    text = text.replace("" "", ""_"")\n    while ""__"" in text:\n        text = text.replace(""__"", ""-"")
+                                  ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/141,file_name_check,completed,stop,92,RUNTIME_ERROR,0.372,"Traceback (most recent call last):
+  File ""<stdin>"", line 49, in <module>
+  File ""<stdin>"", line 44, in check
+  File ""<stdin>"", line 5, in file_name_check
+IndexError: string index out of range
+"
+llama-research:latest,HumanEval/142,sum_squares,completed,stop,48,FAIL_TEST,0.347,"Traceback (most recent call last):
+  File ""<stdin>"", line 27, in <module>
+  File ""<stdin>"", line 11, in check
+AssertionError
+"
+llama-research:latest,HumanEval/143,words_in_sentence,completed,stop,140,PASS,0.311,All official tests passed.
+llama-research:latest,HumanEval/144,simplify,completed,stop,27,RUNTIME_ERROR,0.395,"Traceback (most recent call last):
+  File ""<stdin>"", line 29, in <module>
+  File ""<stdin>"", line 10, in check
+  File ""<stdin>"", line 5, in simplify
+TypeError: can't multiply sequence by non-int of type 'str'
+"
+llama-research:latest,HumanEval/145,order_by_points,completed,stop,33,FAIL_TEST,0.351,"Traceback (most recent call last):
+  File ""<stdin>"", line 20, in <module>
+  File ""<stdin>"", line 8, in check
+AssertionError
+"
+llama-research:latest,HumanEval/146,specialFilter,completed,stop,55,PASS,0.309,All official tests passed.
+llama-research:latest,HumanEval/147,get_max_triples,completed,stop,99,PASS,0.32,All official tests passed.
+llama-research:latest,HumanEval/148,bf,completed,stop,116,FAIL_TEST,0.343,"Traceback (most recent call last):
+  File ""<stdin>"", line 29, in <module>
+  File ""<stdin>"", line 18, in check
+AssertionError: Third test error: ('Earth', 'Jupiter', 'Mars', 'Saturn', 'Venus')
+"
+llama-research:latest,HumanEval/149,sorted_list_sum,completed,stop,23,FAIL_TEST,0.34,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 22, in check
+AssertionError
+"
+llama-research:latest,HumanEval/150,x_or_y,completed,stop,79,PASS,0.343,All official tests passed.
+llama-research:latest,HumanEval/151,double_the_difference,completed,stop,25,FAIL_TEST,0.363,"Traceback (most recent call last):
+  File ""<stdin>"", line 34, in <module>
+  File ""<stdin>"", line 26, in check
+AssertionError: This prints if this assert fails 5 (also good for debugging!)
+"
+llama-research:latest,HumanEval/152,compare,completed,stop,25,PASS,0.333,All official tests passed.
+llama-research:latest,HumanEval/153,Strongest_Extension,completed,stop,57,PASS,0.343,All official tests passed.
+llama-research:latest,HumanEval/154,cycpattern_check,completed,stop,37,PASS,0.35,All official tests passed.
+llama-research:latest,HumanEval/155,even_odd_count,completed,stop,62,PASS,0.335,All official tests passed.
+llama-research:latest,HumanEval/156,int_to_mini_roman,completed,stop,133,PASS,0.359,All official tests passed.
+llama-research:latest,HumanEval/157,right_angle_triangle,completed,stop,49,SYNTAX_ERROR,0.33,"  File ""<stdin>"", line 12
+    if a**2 + b**2 == c**2 or a**2 + c**2 == b**2 or b**2 + c**2 == a**2: \n        return True \n    else: \n        return False
+                                                                           ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/158,find_max,completed,stop,28,FAIL_TEST,0.37,"Traceback (most recent call last):
+  File ""<stdin>"", line 24, in <module>
+  File ""<stdin>"", line 10, in check
+AssertionError: t2
+"
+llama-research:latest,HumanEval/159,eat,completed,stop,39,SYNTAX_ERROR,0.346,"  File ""<stdin>"", line 31
+    total_eaten = number + need\n    total_remaining = remaining - need\n    if total_remaining < 0:\n        total_remaining = 0\n    return [total_eaten, total_remaining]
+                                ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/160,do_algebra,completed,stop,86,SYNTAX_ERROR,0.341,"  File ""<stdin>"", line 27
+    result = 0\n    for i in range(len(operator)):\n        if operator[i] == '+':\n            result += operand[i]\n        elif operator[i] == '-':\n            result -= operand[i]\n        elif operator[i] == '*':\n            result *= operand[i]\n        elif operator[i] == '//':\n            result //= operand[i]\n        elif operator[i] == '**':\n            result **= operand[i]\n    return result
+               ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/161,solve,completed,stop,28,RUNTIME_ERROR,0.328,"Traceback (most recent call last):
+  File ""<stdin>"", line 32, in <module>
+  File ""<stdin>"", line 18, in check
+  File ""<stdin>"", line 13, in solve
+NameError: name 'c' is not defined
+"
+llama-research:latest,HumanEval/162,string_to_md5,completed,stop,17,SYNTAX_ERROR,0.352,"  File ""<stdin>"", line 9
+    import hashlib\n\n    return hashlib.md5(text.encode()).hexdigest() if text else None
+                   ^
+SyntaxError: unexpected character after line continuation character
+"
+llama-research:latest,HumanEval/163,generate_integers,completed,stop,41,FAIL_TEST,0.367,"Traceback (most recent call last):
+  File ""<stdin>"", line 19, in <module>
+  File ""<stdin>"", line 9, in check
+AssertionError: Test 1
+"

@@ -1,0 +1,26 @@
+model,task_id,entry_point,generation_status,done_reason,output_tokens,execution_status,execution_detail
+deepseek-research:latest,HumanEval/30,get_positive,completed,stop,889,PASS,0.359s
+deepseek-research:latest,HumanEval/81,numerical_letter_grade,completed,length,2048,NO_CODE,No usable completion in saved generation.
+deepseek-research:latest,HumanEval/128,prod_signs,completed,stop,1534,PASS,0.366s
+deepseek-research:latest,HumanEval/131,digits,completed,stop,2015,PASS,0.344s
+deepseek-research:latest,HumanEval/26,remove_duplicates,completed,length,2048,NO_CODE,No usable completion in saved generation.
+qwen3-research:latest,HumanEval/30,get_positive,completed,stop,14,PASS,0.352s
+qwen3-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,143,PASS,0.347s
+qwen3-research:latest,HumanEval/128,prod_signs,completed,stop,74,PASS,0.348s
+qwen3-research:latest,HumanEval/131,digits,completed,stop,57,PASS,0.345s
+qwen3-research:latest,HumanEval/26,remove_duplicates,completed,stop,55,PASS,0.411s
+llama-research:latest,HumanEval/30,get_positive,completed,stop,14,PASS,0.376s
+llama-research:latest,HumanEval/81,numerical_letter_grade,completed,stop,251,SYNTAX_ERROR,"  File ""<stdin>"", line 28
+    return ['A+'] * len(grades)
+    ^^^^^^
+IndentationError: expected an indented block after 'if' statement on line 27
+"
+llama-research:latest,HumanEval/128,prod_signs,completed,stop,72,PASS,0.342s
+llama-research:latest,HumanEval/131,digits,completed,stop,41,FAIL_TEST,"Traceback (most recent call last):
+  File ""<stdin>"", line 24, in <module>
+  File ""<stdin>"", line 20, in check
+AssertionError
+"
+llama-research:latest,HumanEval/26,remove_duplicates,completed,stop,32,SYNTAX_ERROR,"  File ""<stdin>"", line 16
+SyntaxError: 'return' outside function
+"

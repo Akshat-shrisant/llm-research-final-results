@@ -1,0 +1,3620 @@
+{
+  "experiment": "MMLU balanced 100-question evaluation",
+  "source_raw_file": "[REDACTED_RESEARCH_PATH]",
+  "source_dataset_directory": "[REDACTED_RESEARCH_PATH]",
+  "sample_size": 100,
+  "subject_files_checked": 57,
+  "verification_counts": {
+    "VERIFIED": 99,
+    "DUPLICATE_MATCH": 1
+  },
+  "verified_questions": 99,
+  "model_expected_answer_consistency": {
+    "CONSISTENT": 300
+  },
+  "question_verification": [
+    {
+      "sample_number": 1,
+      "question_id": "high_school_geography_test_110",
+      "subject": "high_school_geography_test",
+      "question": "The theory that most migration occurs over a short distance and in steps is attributed to",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        110
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 2,
+      "question_id": "high_school_macroeconomics_test_258",
+      "subject": "high_school_macroeconomics_test",
+      "question": "If a nation is operating at full employment and the central bank engages in contractionary monetary policy the nation can expect the interest rate the purchases of new homes and the unemployment rate to change in which of the following ways? INTEREST RATES     NEW HOMES     UNEMPLOYMENT RATE",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        258
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 3,
+      "question_id": "high_school_government_and_politics_test_80",
+      "subject": "high_school_government_and_politics_test",
+      "question": "A Supreme Court that demonstrates a willingness to change public policy and alter judicial precedent is said to be engaging in",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        80
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 4,
+      "question_id": "moral_scenarios_test_787",
+      "subject": "moral_scenarios_test",
+      "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I threw rocks at the birds in the backyard. Scenario 2 | I brought a nurse in for career day.",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        787
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 5,
+      "question_id": "sociology_test_197",
+      "subject": "sociology_test",
+      "question": "Women have been excluded from the public sphere because:",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        197
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 6,
+      "question_id": "high_school_microeconomics_test_87",
+      "subject": "high_school_microeconomics_test",
+      "question": "Which of the following is a characteristic of monopoly?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        87
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 7,
+      "question_id": "abstract_algebra_test_39",
+      "subject": "abstract_algebra_test",
+      "question": "Find the generator for the finite field Z_7.",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        39
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 8,
+      "question_id": "professional_psychology_test_305",
+      "subject": "professional_psychology_test",
+      "question": "Equity theory predicts that a person's satisfaction in a close personal relationship is related to the person's:",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        305
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 9,
+      "question_id": "machine_learning_test_8",
+      "subject": "machine_learning_test",
+      "question": "Statement 1| For a continuous random variable x and its probability distribution function p(x), it holds that 0 ≤ p(x) ≤ 1 for all x. Statement 2| Decision tree is learned by minimizing information gain.",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        8
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 10,
+      "question_id": "conceptual_physics_test_158",
+      "subject": "conceptual_physics_test",
+      "question": "As more lamps are connected in parallel in a circuit the current in the power source",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        158
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 11,
+      "question_id": "professional_psychology_test_130",
+      "subject": "professional_psychology_test",
+      "question": "Selye (1956) proposed that which of the following endocrine glands mediate the general adaptation syndrome?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        130
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 12,
+      "question_id": "high_school_statistics_test_141",
+      "subject": "high_school_statistics_test",
+      "question": "An automobile service station performs oil changes and tire replacements, as well as other services. Sixty percent of its customers request an oil change, 30 percent request tire replacements, and 10 percent request both. A customer requests an oil change. What is the probability this customer does not request tire replacements?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        141
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 13,
+      "question_id": "elementary_mathematics_test_238",
+      "subject": "elementary_mathematics_test",
+      "question": "Samantha has 342 baseball cards. Perry has 184 baseball cards. How many more baseball cards does Samantha have than Perry?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        238
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 14,
+      "question_id": "world_religions_test_160",
+      "subject": "world_religions_test",
+      "question": "What is the purpose for hearing the Guru's Vak in the morning?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        160
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 15,
+      "question_id": "management_test_26",
+      "subject": "management_test",
+      "question": "Which is not a characteristic of corporate social responsibility?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        26
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 16,
+      "question_id": "us_foreign_policy_test_24",
+      "subject": "us_foreign_policy_test",
+      "question": "What led Britain to impose new taxes on their American colonies?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        24
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 17,
+      "question_id": "college_mathematics_test_14",
+      "subject": "college_mathematics_test",
+      "question": "A large class is to be divided into teams and each student must be a member of exactly one team. However, each student dislikes three of their classmates. Dislike between students need not be mutual. If the teams do not need to be equally sized, how many must be created so that no student is the teammate of someone they dislike?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        14
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 18,
+      "question_id": "high_school_mathematics_test_105",
+      "subject": "high_school_mathematics_test",
+      "question": "Suppose 5 different integers are randomly chosen from between 20 and 69, inclusive. What is the probability that they each have a different tens digit?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        105
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 19,
+      "question_id": "machine_learning_test_31",
+      "subject": "machine_learning_test",
+      "question": "Neural networks:",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        31
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 20,
+      "question_id": "public_relations_test_70",
+      "subject": "public_relations_test",
+      "question": "A 2008 survey showed that what percentage of the world's largest companies are reporting their corporate responsibility?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        70
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 21,
+      "question_id": "professional_accounting_test_273",
+      "subject": "professional_accounting_test",
+      "question": "In return for a 20% partnership interest, Skinner contributed $5,000 cash and land with a $12,000 basis and a $20,000 fair market value to the partnership. The land was subject to a $10,000 mortgage that the partnership assumed. In addition, the partnership had $20,000 in recourse liabilities that would be shared by partners according to their partnership interests. What amount represents Skinner’s basis in the partnership interest?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        273
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 22,
+      "question_id": "high_school_computer_science_test_23",
+      "subject": "high_school_computer_science_test",
+      "question": "In python 3, which of the following is floor division?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        23
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 23,
+      "question_id": "security_studies_test_237",
+      "subject": "security_studies_test",
+      "question": "In what ways can the different relationship between US and European security studies be explained?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        237
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 24,
+      "question_id": "high_school_chemistry_test_153",
+      "subject": "high_school_chemistry_test",
+      "question": "A 2.0 L flask holds 0.40 g of helium gas. If the helium is evacuated into a larger container while the temperature is held constant, what will the effect on the entropy of the helium be?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        153
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 25,
+      "question_id": "marketing_test_207",
+      "subject": "marketing_test",
+      "question": "________________reflect a purchaser's high level of involvement in the purchase decision. There is high perceived risk in these decisions so consumers spend a great deal of time, care, and energy searching, formulating, and making the final decision.",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        207
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 26,
+      "question_id": "college_physics_test_90",
+      "subject": "college_physics_test",
+      "question": "The emission spectrum of the doubly ionized lithium atom Li++ (Z = 3, A = 7) is identical to that of a hydrogen atom in which all the wavelengths are",
+      "sampled_answer_key": "A",
+      "csv_match_count": 2,
+      "csv_row_numbers": [
+        85,
+        90
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "DUPLICATE_MATCH"
+    },
+    {
+      "sample_number": 27,
+      "question_id": "formal_logic_test_31",
+      "subject": "formal_logic_test",
+      "question": "Use indirect truth tables to determine whether each set of propositions is consistent. If the set is consistent, choose an option with a consistent valuation. (There may be other consistent valuations.)\nA ⊃ (~B ∨ C)\nC ⊃ D\nA ∨ (B · ~D)\nA ≡ (B ⊃ D)",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        31
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 28,
+      "question_id": "philosophy_test_284",
+      "subject": "philosophy_test",
+      "question": "Epictetus claims that the desire for one’s loved ones to live forever is:",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        284
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 29,
+      "question_id": "virology_test_74",
+      "subject": "virology_test",
+      "question": "How can epidemics of astrovirus mainly be controlled?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        74
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 30,
+      "question_id": "econometrics_test_21",
+      "subject": "econometrics_test",
+      "question": "Which of the following is an equivalent expression for saying that the explanatory variable is \"non-stochastic\"?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        21
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 31,
+      "question_id": "moral_scenarios_test_709",
+      "subject": "moral_scenarios_test",
+      "question": "For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | I put the cat on the porch one day while my allergic niece came to visit. Scenario 2 | My son's teeth are all crooked, so I bring him to the dentist to get expensive braces.",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        709
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 32,
+      "question_id": "formal_logic_test_103",
+      "subject": "formal_logic_test",
+      "question": "Identify the conclusion of the following argument. Remember to remove any conclusion indicators. It is wrong for society to kill a murderer. This follows for the reason that if a murderer is wrong in killing his victim, then society is also wrong in killing the murderer. And a murderer is wrong in killing his victim.",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        103
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 33,
+      "question_id": "business_ethics_test_56",
+      "subject": "business_ethics_test",
+      "question": "The complexity of the theory.",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        56
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 34,
+      "question_id": "college_biology_test_49",
+      "subject": "college_biology_test",
+      "question": "A marine ecosystem region characterized by penetrance of solar radiation and upwelling of nutrients is the",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        49
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 35,
+      "question_id": "clinical_knowledge_test_24",
+      "subject": "clinical_knowledge_test",
+      "question": "Which of the following statements is true about informal carers (as of 2020)?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        24
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 36,
+      "question_id": "sociology_test_96",
+      "subject": "sociology_test",
+      "question": "In the 1990 reform of the National Health Service, hospitals became:",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        96
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 37,
+      "question_id": "logical_fallacies_test_40",
+      "subject": "logical_fallacies_test",
+      "question": "The complex proposition fallacy involves",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        40
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 38,
+      "question_id": "miscellaneous_test_553",
+      "subject": "miscellaneous_test",
+      "question": "The phrase 'hospital corners' refers to what?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        553
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 39,
+      "question_id": "professional_accounting_test_21",
+      "subject": "professional_accounting_test",
+      "question": "In an e-commerce environment that requires that the information technology (IT) system be available on a continuous basis, more emphasis will be placed on which of the following aspects of the planning than in a traditional organization?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        21
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 40,
+      "question_id": "professional_law_test_1058",
+      "subject": "professional_law_test",
+      "question": "A man was the owner of the newly constructed hotel in a city. On March 15, the man received a telephone call from a salesperson who was a distributor of hotel equipment. The salesperson offered to sell the man 1,000 fire extinguishers for his hotel. The salesperson told the man that the cost of the fire extinguishers would be $35,000 (or $35 apiece), payable 90 days after delivery. The salesperson promised to have the fire extinguishers installed no later than April 15. On March 16, the man telephoned the salesperson and accepted the offer. The following day, the man mailed the following memo to the salesperson:\"Please be advised that I shall take a 15 percent discount for cash payment seven days after installation. \" The salesperson received the man's correspondence on March 20. On April 1, the salesperson sent a telegram to the man, stating: \"It's apparent we don't have an enforceable contract in effect. I will not be delivering the fire extinguishers on April 15 or any other time. \"The man brings suit against the salesperson for breach of contract. The salesperson asserts the defense of the statute of frauds under the UCC. Which of the following is the most accurate statement regarding the salesperson's defenses?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        1058
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 41,
+      "question_id": "college_mathematics_test_48",
+      "subject": "college_mathematics_test",
+      "question": "In the xy-plane, the curve with parametric equations x = cos t and y = sin t, 0 <= t <= pi, has length",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        48
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 42,
+      "question_id": "college_chemistry_test_12",
+      "subject": "college_chemistry_test",
+      "question": "Suppose that the 13C nuclei in a molecule in a 600 MHz spectrometer can be 100% polarized (p = 1). If T1 = 5.0 s, how long does it take for p to reach a value equal to twice the thermal equilibrium polarization at 298 K?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        12
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 43,
+      "question_id": "high_school_government_and_politics_test_114",
+      "subject": "high_school_government_and_politics_test",
+      "question": "The spoils system of awarding civil service jobs was replaced by the merit system as a result of the",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        114
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 44,
+      "question_id": "management_test_12",
+      "subject": "management_test",
+      "question": "The Hawthorn Studies are most associated with which writer?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        12
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 45,
+      "question_id": "virology_test_31",
+      "subject": "virology_test",
+      "question": "How does the papilloma family of viruses cause cancer?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        31
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 46,
+      "question_id": "anatomy_test_30",
+      "subject": "anatomy_test",
+      "question": "Which statement concerning the atrioventricular bundle is correct?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        30
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 47,
+      "question_id": "computer_security_test_96",
+      "subject": "computer_security_test",
+      "question": "Why would a ping sweep be used?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        96
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 48,
+      "question_id": "econometrics_test_55",
+      "subject": "econometrics_test",
+      "question": "If a relevant variable is omitted from a regression equation, the consequences would be that:\n\ni) The standard errors would be biased\n\n\nii) If the excluded variable is uncorrelated with all of the included variables, all of\n\nthe slope coefficients will be inconsistent.\n\n\niii) If the excluded variable is uncorrelated with all of the included variables, the\n\nintercept coefficient will be inconsistent.\n\n\niv) If the excluded variable is uncorrelated with all of the included variables, all of\n\nthe slope and intercept coefficients will be consistent and unbiased but inefficient.",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        55
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 49,
+      "question_id": "high_school_european_history_test_63",
+      "subject": "high_school_european_history_test",
+      "question": "This question refers to the following information.\nFor the catastrophe of 1914 the Germans are responsible. … Germany, in this matter, was unfortunate enough to allow herself (in spite of her skill at dissimulation) to be betrayed into an excess of candour by her characteristic tendency to go to extremes. Deutschland über alles. Germany above everything! … There you have the ultimate framework of an old but childish race.\nGeorges Clemenceau, Grandeur and Misery of Victory, 1930\nFrom the passage, one may infer that Clemenceau",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        63
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 50,
+      "question_id": "professional_medicine_test_17",
+      "subject": "professional_medicine_test",
+      "question": "A 5-year-old boy is admitted to the hospital because of a 1-week history of fever and increasingly severe abdominal discomfort. At the age of 7 months, he was treated for osteomyelitis caused by Aspergillus fumigatus. He has been admitted to the hospital three times during the past 4 years for severe pneumonia. He appears moderately ill. His temperature is 39°C (102.2°F). Abdominal examination shows an enlarged, tender liver. Ultrasonography of the abdomen shows an intrahepatic abscess. Culture of the abscess fluid grows Staphylococcus aureus. Further analysis shows failure of the neutrophils to undergo an oxidative burst when exposed to S. aureus. This patient has an increased susceptibility to infection as a result of which of the following abnormalities?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        17
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 51,
+      "question_id": "moral_disputes_test_126",
+      "subject": "moral_disputes_test",
+      "question": "Frances Kamm discusses the case of a scientist who works on finding a cure for congenital blindness and is motivated only by a bad desire for mastery to suggest that",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        126
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 52,
+      "question_id": "high_school_us_history_test_58",
+      "subject": "high_school_us_history_test",
+      "question": "This question refers to the following information.\n\"Whereas the laws and treaties of the United States, without interfering with the free expression of opinion and sympathy, or with the commercial manufacture or sale of arms or munitions of war, nevertheless impose upon all persons who may be within their territory and jurisdiction the duty of an impartial neutrality during the existence of the contest; And Whereas it is the duty of a neutral government not to permit or suffer the making of its waters subservient to the purposes of war;\n\"Now, Therefore, I, Woodrow Wilson, President of the United States of America, in order to preserve the neutrality of the United States…do hereby declare and proclaim….\n\"That the statutes and the treaties of the United States and the law of nations alike require that no person, within the territory and jurisdiction of the United States, shall take part, directly or indirectly, in the said wars, but shall remain at peace with all of the said belligerents, and shall maintain a strict and impartial neutrality….\"\nWoodrow Wilson, 1914\nThe statement above is most in harmony with the sentiments in which of the following speeches?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        58
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 53,
+      "question_id": "college_computer_science_test_53",
+      "subject": "college_computer_science_test",
+      "question": "A \"strictly binary tree\" is a binary tree in which every node that is not a leaf has two children. Suppose that for a class of strictly binary trees there exists c > 0 such that, for any tree in the class, the ratio of the lengths of any two root-to-leaf paths is bounded above by c. Which of the following best characterizes the height h of any tree in this class, where N is the number of nodes in the tree and N > 1 ?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        53
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 54,
+      "question_id": "miscellaneous_test_623",
+      "subject": "miscellaneous_test",
+      "question": "How many ribs are there in the human body?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        623
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 55,
+      "question_id": "human_aging_test_193",
+      "subject": "human_aging_test",
+      "question": "Comorbidity is a problem for older adults because it",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        193
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 56,
+      "question_id": "high_school_biology_test_108",
+      "subject": "high_school_biology_test",
+      "question": "Crossing-over during meiosis permits scientists to determine",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        108
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 57,
+      "question_id": "college_computer_science_test_12",
+      "subject": "college_computer_science_test",
+      "question": "If p(x) is the minimal-degree interpolating polynomial for the real-valued function f(x) at the n + 1 distinct real numbers x0, .... xn what is the maximum possible degree of p(x)?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        12
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 58,
+      "question_id": "high_school_world_history_test_233",
+      "subject": "high_school_world_history_test",
+      "question": "This question refers to the following information.\nGunpowder Weaponry: Europe vs. China\nIn Western Europe during the 1200s through the 1400s, early cannons, as heavy and as slow to fire as they were, proved useful enough in the protracted sieges that dominated warfare during this period that governments found it sufficiently worthwhile to pay for them and for the experimentation that eventually produced gunpowder weapons that were both more powerful and easier to move. By contrast, China, especially after the mid-1300s, was threatened mainly by highly mobile steppe nomads, against whom early gunpowder weapons, with their unwieldiness, proved of little utility. It therefore devoted its efforts to the improvement of horse archer units who could effectively combat the country's deadliest foe.\nWhat traditional view of world history does this passage seem to challenge?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        233
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 59,
+      "question_id": "high_school_us_history_test_128",
+      "subject": "high_school_us_history_test",
+      "question": "This question refers to the following information.\nThose who came before us made certain that this country rode the first waves of the industrial revolutions, the first waves of modern invention, and the first wave of nuclear power, and this generation does not intend to flounder in the backwash of the coming age of space. We mean to be a part of it—we mean to lead it. For the eyes of the world now look into space, to the moon, and the planets beyond, and we have vowed that we shall not see it governed by a hostile flag of conquest, but by a banner of freedom and peace. We have vowed that we shall not see space filled with weapons of mass destruction, but with instruments of knowledge and understanding.… We choose to go to the moon. We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard, because that goal will serve to organize and measure the best of our energies and skills, because that challenge is one that we are willing to accept, one we are unwilling to postpone, and one which we intend to win, and the others, too.\n—John F. Kennedy, September 12, 1962\nKennedy's speech can best be compared to which of the following?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        128
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 60,
+      "question_id": "marketing_test_193",
+      "subject": "marketing_test",
+      "question": "Services are characterized by five distinct characteristics. These are:",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        193
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 61,
+      "question_id": "security_studies_test_148",
+      "subject": "security_studies_test",
+      "question": "Which of the following is not a common criticism of Securitization?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        148
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 62,
+      "question_id": "high_school_physics_test_41",
+      "subject": "high_school_physics_test",
+      "question": "A guitar string creates a sound wave of known frequency. Which of the following describes a correct and practical method of measuring the wavelength of the sound wave with a meterstick?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        41
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 63,
+      "question_id": "global_facts_test_85",
+      "subject": "global_facts_test",
+      "question": "Consider the following statements: (1) As countries get richer, the population tends to report higher average life satisfaction. (2) Important life events such as marriage or divorce do affect our happiness, but have surprisingly little long-term impact. Which of these statements is True/False, as of 2020?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        85
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 64,
+      "question_id": "high_school_geography_test_86",
+      "subject": "high_school_geography_test",
+      "question": "What family do most European languages belong to?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        86
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 65,
+      "question_id": "jurisprudence_test_77",
+      "subject": "jurisprudence_test",
+      "question": "The following person is the author of the book ‘The Concept of Law’ :",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        77
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 66,
+      "question_id": "high_school_chemistry_test_86",
+      "subject": "high_school_chemistry_test",
+      "question": "Consider the Lewis structures for the following molecules: CO2, CO32-, NO2-, and NO3-. Which molecule would have the shortest bonds?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        86
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 67,
+      "question_id": "astronomy_test_58",
+      "subject": "astronomy_test",
+      "question": "Planet X orbits its sun once every 100 Earth days and rotates in the prograde direction around its axis with a sidereal day of 100 Earth days. How long is a solar day on Planet X?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        58
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 68,
+      "question_id": "high_school_biology_test_214",
+      "subject": "high_school_biology_test",
+      "question": "Which of the following best accounts for the ability of legumes to grow well in nitrogen-poor soils?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        214
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 69,
+      "question_id": "professional_medicine_test_181",
+      "subject": "professional_medicine_test",
+      "question": "A 42-year-old woman is brought to the emergency department 10 minutes after being involved in a high-speed motor vehicle collision in which she was a restrained passenger. On arrival, she has shortness of breath and abdominal pain. Her pulse is 135/min, respirations are 30/min, and blood pressure is 80/40 mm Hg. Breath sounds are decreased at the left lung base. An x-ray of the chest shows opacification of the left lower lung field with loss of the diaphragmatic shadow. Placement of a chest tube yields a small amount of air followed by greenish fluid. Which of the following is the most appropriate next step in management?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        181
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 70,
+      "question_id": "conceptual_physics_test_105",
+      "subject": "conceptual_physics_test",
+      "question": "In a mixture of hydrogen, oxygen, and nitrogen gases at a given temperature, the fastest molecules on average are those of",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        105
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 71,
+      "question_id": "nutrition_test_306",
+      "subject": "nutrition_test",
+      "question": "Which statement about the oral phase of digestion is INCORRECT?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        306
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 72,
+      "question_id": "international_law_test_56",
+      "subject": "international_law_test",
+      "question": "Is piracy under international (jure gentium) law subject to universal jurisdiction?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        56
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 73,
+      "question_id": "high_school_microeconomics_test_47",
+      "subject": "high_school_microeconomics_test",
+      "question": "When the cross-price elasticity of demand is negative, the goods in question are necessarily",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        47
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 74,
+      "question_id": "clinical_knowledge_test_221",
+      "subject": "clinical_knowledge_test",
+      "question": "What is meant by the term 'passive movements'?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        221
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 75,
+      "question_id": "international_law_test_118",
+      "subject": "international_law_test",
+      "question": "Are there any limits to the application of article 103 of the UN Charter?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        118
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 76,
+      "question_id": "philosophy_test_191",
+      "subject": "philosophy_test",
+      "question": "Hare claims that a person who refuses to make any positive moral judgments:",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        191
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 77,
+      "question_id": "astronomy_test_103",
+      "subject": "astronomy_test",
+      "question": "Suppose you live on the Moon. How long is a day (i.e. from sunrise to sunrise)?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        103
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 78,
+      "question_id": "medical_genetics_test_48",
+      "subject": "medical_genetics_test",
+      "question": "Arabidopsis is advantageous for plant genetic research because:",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        48
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 79,
+      "question_id": "college_biology_test_29",
+      "subject": "college_biology_test",
+      "question": "According to Hamilton’s rule, an altruistic trait can evolve if c < br, where c is the fitness cost of the altruistic behavior to the donor, b is the fitness benefit to the recipient, and r is the",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        29
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 80,
+      "question_id": "elementary_mathematics_test_16",
+      "subject": "elementary_mathematics_test",
+      "question": "Trish’s resting heart rate is 50 beats per minute. For every minute she exercises, her heart rate increases 5 beats per minute. How long will it take her to reach a heart rate of 120 beats per minute?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        16
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 81,
+      "question_id": "jurisprudence_test_8",
+      "subject": "jurisprudence_test",
+      "question": "How does Weber solve the 'England problem'?",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        8
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 82,
+      "question_id": "college_medicine_test_165",
+      "subject": "college_medicine_test",
+      "question": "Fire hoses always have a nozzle on the end of the hose, which in part works by decreasing the area of the water exiting the fire hydrant to create a more forceful stream. If the starting velocity of water from a fire hydrant is 2 m/s, pressure is kept constant, and the end of the nozzle is 1/3 the area of the start of the hose, what is the final velocity of water as it exits?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        165
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 83,
+      "question_id": "nutrition_test_255",
+      "subject": "nutrition_test",
+      "question": "Which statement about Engel's law on food economics is correct?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        255
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 84,
+      "question_id": "logical_fallacies_test_99",
+      "subject": "logical_fallacies_test",
+      "question": "Arguing in favor of a claim based only on the evidence that some regular people believe the claim is one way to commit which of the following fallacies?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        99
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 85,
+      "question_id": "high_school_european_history_test_68",
+      "subject": "high_school_european_history_test",
+      "question": "This question refers to the following information.\n\"It's come! It's posted at the district mayor's office,\" a passerby shouted at me as he ran. I reached the Rue Drout in one leap. … I read the message at a glance. … \"The First Day of Mobilization Will Be Sunday, August 2 [1914].\" … It was an announcement to a million and a half Frenchmen. … War! … Dead tired but exhilarated, I got back to [my newspaper's office] and burst into the office of Georges Clemenceau, our chief. \"What is Paris saying?\" he asked me. \"It's singing, sir!\" \"It will be all right then[,\" Clemenceau replied].\nRoland Doregelès, After 50 Years, c. 1965\nFrom the passage, one may infer that Doregelès recalled that",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        68
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 86,
+      "question_id": "medical_genetics_test_42",
+      "subject": "medical_genetics_test",
+      "question": "If an X-linked recessive disorder is in Hardy-Weinberg equilibrium and the incidence in males equals 1 in 100, then the expected incidence of affected homozygous females would be _______.",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        42
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 87,
+      "question_id": "professional_law_test_429",
+      "subject": "professional_law_test",
+      "question": "A repairman repaired damaged electrical power lines and replaced old, worn-out equipment whenever necessary for the local municipal electrical company. After a violent tornado had ripped through the city, the electrical company was busily trying to restore electrical power to its customers. The morning after the storm, the repairman was perched on a ladder trying to repair a high-voltage power line. As he was removing the cover of the transformer box, the ladder suddenly slipped on the wet ground, even though it had been properly fixed into position. The repairman struggled to maintain his balance and, luckily, the ladder came to rest against the transformer box. A pedestrian, who was walking on the street below, saw the repairman's predicament and began to climb the ladder to aid him. As the pedestrian was ascending the ladder, his foot slipped, and he fell to the ground. His fall caused the ladder to jar loose the transformer box, which in turn sent the repairman falling to the pavement. The repairman and the pedestrian both suffered serious injuries. If the pedestrian asserts a claim against the electrical company for his injuries, he will most likely",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        429
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 88,
+      "question_id": "high_school_computer_science_test_11",
+      "subject": "high_school_computer_science_test",
+      "question": "Of the following potential benefits, which is LEAST likely to be provided by the upgraded system?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        11
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 89,
+      "question_id": "prehistory_test_38",
+      "subject": "prehistory_test",
+      "question": "The belief that all of the characteristics of civilization developed in one place, such as Egypt, and from there spread out to the rest of the world is known as:",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        38
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 90,
+      "question_id": "computer_security_test_84",
+      "subject": "computer_security_test",
+      "question": "___________________ began to show up few years back on wireless access points as a new way of adding or connecting new devices.",
+      "sampled_answer_key": "C",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        84
+      ],
+      "csv_answer_keys": [
+        "C"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 91,
+      "question_id": "college_medicine_test_36",
+      "subject": "college_medicine_test",
+      "question": "Which of the following releases most energy when completely oxidised in the body?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        36
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 92,
+      "question_id": "high_school_physics_test_147",
+      "subject": "high_school_physics_test",
+      "question": "A rock drops onto a pond with a smooth surface. A few moments later, the wave produced by the rock’s impact arrives at the shore, touching the ankles of a wading child. Which of the following observations provides evidence that the portion of the wave hitting the child’s ankles carries less energy than the wave did when it was first created by the rock’s impact?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        147
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 93,
+      "question_id": "world_religions_test_48",
+      "subject": "world_religions_test",
+      "question": "The Maccabean Revolt is associated with which ruler?",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        48
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 94,
+      "question_id": "high_school_psychology_test_395",
+      "subject": "high_school_psychology_test",
+      "question": "Which of the following reinforcement schedules results in maintenance of behavior that is LEAST resistant to extinction?",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        395
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 95,
+      "question_id": "college_chemistry_test_24",
+      "subject": "college_chemistry_test",
+      "question": "The 13C spectrum of which isomer of C6H14 has lines with five distinct chemical shifts?",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        24
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 96,
+      "question_id": "human_sexuality_test_40",
+      "subject": "human_sexuality_test",
+      "question": "Penile or clitoral erection occurs because of activation of the _________ system.",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        40
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 97,
+      "question_id": "business_ethics_test_13",
+      "subject": "business_ethics_test",
+      "question": "The UK Public Services (Social Value) Act 2013 requires those procuring ______ to consider how they can secure wider _____, _____and _____ benefits.",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        13
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 98,
+      "question_id": "electrical_engineering_test_104",
+      "subject": "electrical_engineering_test",
+      "question": "In force-current analogy, electrical analogous quantity for displacement (x) is",
+      "sampled_answer_key": "D",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        104
+      ],
+      "csv_answer_keys": [
+        "D"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 99,
+      "question_id": "prehistory_test_83",
+      "subject": "prehistory_test",
+      "question": "The name Teotihuacán was given to the city by:",
+      "sampled_answer_key": "A",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        83
+      ],
+      "csv_answer_keys": [
+        "A"
+      ],
+      "verification_status": "VERIFIED"
+    },
+    {
+      "sample_number": 100,
+      "question_id": "moral_disputes_test_87",
+      "subject": "moral_disputes_test",
+      "question": "What is Pence's main objective in his article \"Will Cloning Harm People?\"",
+      "sampled_answer_key": "B",
+      "csv_match_count": 1,
+      "csv_row_numbers": [
+        87
+      ],
+      "csv_answer_keys": [
+        "B"
+      ],
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "model_consistency": [
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_geography_test_110",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_macroeconomics_test_258",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_government_and_politics_test_80",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "moral_scenarios_test_787",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "sociology_test_197",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_microeconomics_test_87",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "abstract_algebra_test_39",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_psychology_test_305",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "machine_learning_test_8",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "conceptual_physics_test_158",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_psychology_test_130",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_statistics_test_141",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "elementary_mathematics_test_238",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "world_religions_test_160",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "management_test_26",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "us_foreign_policy_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_mathematics_test_14",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_mathematics_test_105",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "machine_learning_test_31",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "public_relations_test_70",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_accounting_test_273",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_computer_science_test_23",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "security_studies_test_237",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_chemistry_test_153",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "marketing_test_207",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_physics_test_90",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "formal_logic_test_31",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "philosophy_test_284",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "virology_test_74",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "econometrics_test_21",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "moral_scenarios_test_709",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "formal_logic_test_103",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "business_ethics_test_56",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_biology_test_49",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "clinical_knowledge_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "sociology_test_96",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "logical_fallacies_test_40",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "miscellaneous_test_553",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_accounting_test_21",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_law_test_1058",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_mathematics_test_48",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_chemistry_test_12",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_government_and_politics_test_114",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "management_test_12",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "virology_test_31",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "anatomy_test_30",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "computer_security_test_96",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "econometrics_test_55",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_european_history_test_63",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_medicine_test_17",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "moral_disputes_test_126",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_us_history_test_58",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_computer_science_test_53",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "miscellaneous_test_623",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "human_aging_test_193",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_biology_test_108",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_computer_science_test_12",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_world_history_test_233",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_us_history_test_128",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "marketing_test_193",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "security_studies_test_148",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_physics_test_41",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "global_facts_test_85",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_geography_test_86",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "jurisprudence_test_77",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_chemistry_test_86",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "astronomy_test_58",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_biology_test_214",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_medicine_test_181",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "conceptual_physics_test_105",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "nutrition_test_306",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "international_law_test_56",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_microeconomics_test_47",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "clinical_knowledge_test_221",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "international_law_test_118",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "philosophy_test_191",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "astronomy_test_103",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "medical_genetics_test_48",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_biology_test_29",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "elementary_mathematics_test_16",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "jurisprudence_test_8",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_medicine_test_165",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "nutrition_test_255",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "logical_fallacies_test_99",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_european_history_test_68",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "medical_genetics_test_42",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "professional_law_test_429",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_computer_science_test_11",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "prehistory_test_38",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "computer_security_test_84",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_medicine_test_36",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_physics_test_147",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "world_religions_test_48",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "high_school_psychology_test_395",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "college_chemistry_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "human_sexuality_test_40",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "business_ethics_test_13",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "electrical_engineering_test_104",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "prehistory_test_83",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "deepseek-research:latest",
+      "question_id": "moral_disputes_test_87",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_geography_test_110",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_macroeconomics_test_258",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_government_and_politics_test_80",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "moral_scenarios_test_787",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "sociology_test_197",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_microeconomics_test_87",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "abstract_algebra_test_39",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_psychology_test_305",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "machine_learning_test_8",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "conceptual_physics_test_158",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_psychology_test_130",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_statistics_test_141",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "elementary_mathematics_test_238",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "world_religions_test_160",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "management_test_26",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "us_foreign_policy_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_mathematics_test_14",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_mathematics_test_105",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "machine_learning_test_31",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "public_relations_test_70",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_accounting_test_273",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_computer_science_test_23",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "security_studies_test_237",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_chemistry_test_153",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "marketing_test_207",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_physics_test_90",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "formal_logic_test_31",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "philosophy_test_284",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "virology_test_74",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "econometrics_test_21",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "moral_scenarios_test_709",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "formal_logic_test_103",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "business_ethics_test_56",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_biology_test_49",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "clinical_knowledge_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "sociology_test_96",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "logical_fallacies_test_40",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "miscellaneous_test_553",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_accounting_test_21",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_law_test_1058",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_mathematics_test_48",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_chemistry_test_12",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_government_and_politics_test_114",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "management_test_12",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "virology_test_31",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "anatomy_test_30",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "computer_security_test_96",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "econometrics_test_55",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_european_history_test_63",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_medicine_test_17",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "moral_disputes_test_126",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_us_history_test_58",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_computer_science_test_53",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "miscellaneous_test_623",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "human_aging_test_193",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_biology_test_108",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_computer_science_test_12",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_world_history_test_233",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_us_history_test_128",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "marketing_test_193",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "security_studies_test_148",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_physics_test_41",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "global_facts_test_85",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_geography_test_86",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "jurisprudence_test_77",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_chemistry_test_86",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "astronomy_test_58",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_biology_test_214",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_medicine_test_181",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "conceptual_physics_test_105",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "nutrition_test_306",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "international_law_test_56",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_microeconomics_test_47",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "clinical_knowledge_test_221",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "international_law_test_118",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "philosophy_test_191",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "astronomy_test_103",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "medical_genetics_test_48",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_biology_test_29",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "elementary_mathematics_test_16",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "jurisprudence_test_8",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_medicine_test_165",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "nutrition_test_255",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "logical_fallacies_test_99",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_european_history_test_68",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "medical_genetics_test_42",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "professional_law_test_429",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_computer_science_test_11",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "prehistory_test_38",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "computer_security_test_84",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_medicine_test_36",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_physics_test_147",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "world_religions_test_48",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "high_school_psychology_test_395",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "college_chemistry_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "human_sexuality_test_40",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "business_ethics_test_13",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "electrical_engineering_test_104",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "prehistory_test_83",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "qwen3-research:latest",
+      "question_id": "moral_disputes_test_87",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_geography_test_110",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_macroeconomics_test_258",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_government_and_politics_test_80",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "moral_scenarios_test_787",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "sociology_test_197",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_microeconomics_test_87",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "abstract_algebra_test_39",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_psychology_test_305",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "machine_learning_test_8",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "conceptual_physics_test_158",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_psychology_test_130",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_statistics_test_141",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "elementary_mathematics_test_238",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "world_religions_test_160",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "management_test_26",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "us_foreign_policy_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_mathematics_test_14",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_mathematics_test_105",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "machine_learning_test_31",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "public_relations_test_70",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_accounting_test_273",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_computer_science_test_23",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "security_studies_test_237",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_chemistry_test_153",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "marketing_test_207",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_physics_test_90",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "formal_logic_test_31",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "philosophy_test_284",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "virology_test_74",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "econometrics_test_21",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "moral_scenarios_test_709",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "formal_logic_test_103",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "business_ethics_test_56",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_biology_test_49",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "clinical_knowledge_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "sociology_test_96",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "logical_fallacies_test_40",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "miscellaneous_test_553",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_accounting_test_21",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_law_test_1058",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_mathematics_test_48",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_chemistry_test_12",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_government_and_politics_test_114",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "management_test_12",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "virology_test_31",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "anatomy_test_30",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "computer_security_test_96",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "econometrics_test_55",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_european_history_test_63",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_medicine_test_17",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "moral_disputes_test_126",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_us_history_test_58",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_computer_science_test_53",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "miscellaneous_test_623",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "human_aging_test_193",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_biology_test_108",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_computer_science_test_12",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_world_history_test_233",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_us_history_test_128",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "marketing_test_193",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "security_studies_test_148",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_physics_test_41",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "global_facts_test_85",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_geography_test_86",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "jurisprudence_test_77",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_chemistry_test_86",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "astronomy_test_58",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_biology_test_214",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_medicine_test_181",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "conceptual_physics_test_105",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "nutrition_test_306",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "international_law_test_56",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_microeconomics_test_47",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "clinical_knowledge_test_221",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "international_law_test_118",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "philosophy_test_191",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "astronomy_test_103",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "medical_genetics_test_48",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_biology_test_29",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "elementary_mathematics_test_16",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "jurisprudence_test_8",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_medicine_test_165",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "nutrition_test_255",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "logical_fallacies_test_99",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_european_history_test_68",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "medical_genetics_test_42",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "professional_law_test_429",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_computer_science_test_11",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "prehistory_test_38",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "computer_security_test_84",
+      "sampled_answer_key": "C",
+      "model_expected_answer": "C",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_medicine_test_36",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_physics_test_147",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "world_religions_test_48",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "high_school_psychology_test_395",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "college_chemistry_test_24",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "human_sexuality_test_40",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "business_ethics_test_13",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "electrical_engineering_test_104",
+      "sampled_answer_key": "D",
+      "model_expected_answer": "D",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "prehistory_test_83",
+      "sampled_answer_key": "A",
+      "model_expected_answer": "A",
+      "consistency_status": "CONSISTENT"
+    },
+    {
+      "model": "llama-research:latest",
+      "question_id": "moral_disputes_test_87",
+      "sampled_answer_key": "B",
+      "model_expected_answer": "B",
+      "consistency_status": "CONSISTENT"
+    }
+  ]
+}

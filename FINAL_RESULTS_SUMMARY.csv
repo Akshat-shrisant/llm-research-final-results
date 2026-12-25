@@ -1,0 +1,22 @@
+benchmark_or_metric,model,score_count,score_percent,notes
+MMLU,DeepSeek-R1-Distill-Qwen-7B,64/95,67.37,Final sample: 95; 5 excluded after manual verification.
+MMLU,Qwen3-8B,79/95,83.16,Final sample: 95; 5 excluded after manual verification.
+MMLU,Llama-3.1-8B-Instruct,58/95,61.05,Final sample: 95; 5 excluded after manual verification.
+GSM8K,DeepSeek-R1-Distill-Qwen-7B,94/100,94.0,Use 94/100 per uploaded final adjudication; paper draft previously stated 96/100 and must be corrected.
+GSM8K,Qwen3-8B,93/100,93.0,Two answer-key corrections recorded before final scoring.
+GSM8K,Llama-3.1-8B-Instruct,88/100,88.0,Two answer-key corrections recorded before final scoring.
+HumanEval,DeepSeek-R1-Distill-Qwen-7B,93/164,56.71,Corrected execution; one solution per task (pass@1).
+HumanEval,Qwen3-8B,103/164,62.8,Corrected execution; one solution per task (pass@1).
+HumanEval,Llama-3.1-8B-Instruct,71/164,43.29,Corrected execution; one solution per task (pass@1).
+IFEval strict prompt,DeepSeek-R1-Distill-Qwen-7B,,52.13,541 prompts; official evaluation outputs.
+IFEval strict instruction,DeepSeek-R1-Distill-Qwen-7B,,64.03,834 instructions; official evaluation outputs.
+IFEval loose prompt,DeepSeek-R1-Distill-Qwen-7B,,54.53,541 prompts; official evaluation outputs.
+IFEval loose instruction,DeepSeek-R1-Distill-Qwen-7B,,65.59,834 instructions; official evaluation outputs.
+IFEval strict prompt,Qwen3-8B,,83.55,541 prompts; official evaluation outputs.
+IFEval strict instruction,Qwen3-8B,,89.09,834 instructions; official evaluation outputs.
+IFEval loose prompt,Qwen3-8B,,86.14,541 prompts; official evaluation outputs.
+IFEval loose instruction,Qwen3-8B,,90.77,834 instructions; official evaluation outputs.
+IFEval strict prompt,Llama-3.1-8B-Instruct,,74.49,541 prompts; official evaluation outputs.
+IFEval strict instruction,Llama-3.1-8B-Instruct,,81.53,834 instructions; official evaluation outputs.
+IFEval loose prompt,Llama-3.1-8B-Instruct,,79.11,541 prompts; official evaluation outputs.
+IFEval loose instruction,Llama-3.1-8B-Instruct,,85.01,834 instructions; official evaluation outputs.

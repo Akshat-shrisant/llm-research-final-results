@@ -1,0 +1,152 @@
+[
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/30",
+    "entry_point": "get_positive",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 889,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/81",
+    "entry_point": "numerical_letter_grade",
+    "generation_status": "completed",
+    "done_reason": "length",
+    "output_tokens": 2048,
+    "execution_status": "NO_CODE",
+    "execution_detail": "No usable completion was generated."
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/128",
+    "entry_point": "prod_signs",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 1534,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/131",
+    "entry_point": "digits",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 2015,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "deepseek-research:latest",
+    "task_id": "HumanEval/26",
+    "entry_point": "remove_duplicates",
+    "generation_status": "completed",
+    "done_reason": "length",
+    "output_tokens": 2048,
+    "execution_status": "NO_CODE",
+    "execution_detail": "No usable completion was generated."
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/30",
+    "entry_point": "get_positive",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 14,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/81",
+    "entry_point": "numerical_letter_grade",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 143,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/128",
+    "entry_point": "prod_signs",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 74,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/131",
+    "entry_point": "digits",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 57,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "qwen3-research:latest",
+    "task_id": "HumanEval/26",
+    "entry_point": "remove_duplicates",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 55,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/30",
+    "entry_point": "get_positive",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 14,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/81",
+    "entry_point": "numerical_letter_grade",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 251,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/128",
+    "entry_point": "prod_signs",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 72,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/131",
+    "entry_point": "digits",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 41,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  },
+  {
+    "model": "llama-research:latest",
+    "task_id": "HumanEval/26",
+    "entry_point": "remove_duplicates",
+    "generation_status": "completed",
+    "done_reason": "stop",
+    "output_tokens": 32,
+    "execution_status": "RUNTIME_ERROR",
+    "execution_detail": "python: can't open file '/work/run.py': [Errno 13] Permission denied\n"
+  }
+]

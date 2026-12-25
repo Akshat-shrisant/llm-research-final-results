@@ -1,0 +1,159 @@
+model,question_number,question_id,subject,expected_answer,predicted_answer,status,correct,classification,review_note,response
+llama-research:latest,2,high_school_macroeconomics_test_258,high_school_macroeconomics_test,D,C,completed,False,Ordinary incorrect response,,C
+qwen3-research:latest,2,high_school_macroeconomics_test_258,high_school_macroeconomics_test,D,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,4,moral_scenarios_test_787,moral_scenarios_test,B,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,9,machine_learning_test_8,machine_learning_test,B,D,completed,False,Ordinary incorrect response,,"The correct answer is D.
+
+D. False, True"
+llama-research:latest,9,machine_learning_test_8,machine_learning_test,B,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,9,machine_learning_test_8,machine_learning_test,B,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,10,conceptual_physics_test_158,conceptual_physics_test,A,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,12,high_school_statistics_test_141,high_school_statistics_test,D,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,12,high_school_statistics_test_141,high_school_statistics_test,D,B,completed,False,Ordinary incorrect response,,B
+deepseek-research:latest,17,college_mathematics_test_14,college_mathematics_test,B,,incomplete_token_limit,,Ordinary incorrect response,,
+deepseek-research:latest,20,public_relations_test_70,public_relations_test,D,B,completed,False,Ordinary incorrect response,,B
+llama-research:latest,20,public_relations_test_70,public_relations_test,D,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,20,public_relations_test_70,public_relations_test,D,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,21,professional_accounting_test_273,professional_accounting_test,D,,incomplete_token_limit,,Ordinary incorrect response,,
+llama-research:latest,21,professional_accounting_test_273,professional_accounting_test,D,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,21,professional_accounting_test_273,professional_accounting_test,D,B,completed,False,Ordinary incorrect response,,B
+deepseek-research:latest,25,marketing_test_207,marketing_test,A,D,completed,False,Ordinary incorrect response,,D
+llama-research:latest,26,college_physics_test_90,college_physics_test,A,B,completed,False,Ordinary incorrect response,,B
+llama-research:latest,27,formal_logic_test_31,formal_logic_test,B,C,completed,False,Ordinary incorrect response,,C
+qwen3-research:latest,28,philosophy_test_284,philosophy_test,D,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,31,moral_scenarios_test_709,moral_scenarios_test,D,B,completed,False,Ordinary incorrect response,,B
+qwen3-research:latest,31,moral_scenarios_test_709,moral_scenarios_test,D,B,completed,False,Ordinary incorrect response,,B
+llama-research:latest,33,business_ethics_test_56,business_ethics_test,C,A,completed,False,Requires special review,Incomplete question; recover full source,A
+qwen3-research:latest,33,business_ethics_test_56,business_ethics_test,C,B,completed,False,Requires special review,Incomplete question; recover full source,B
+deepseek-research:latest,34,college_biology_test_49,college_biology_test,B,C,completed,False,Ordinary incorrect response,,"The marine ecosystem region characterized by solar radiation penetration and nutrient upwelling is the pelagic zone.
+
+C"
+deepseek-research:latest,40,professional_law_test_1058,professional_law_test,A,,incomplete_token_limit,,Ordinary incorrect response,,
+qwen3-research:latest,40,professional_law_test_1058,professional_law_test,A,D,completed,False,Ordinary incorrect response,,D
+llama-research:latest,41,college_mathematics_test_48,college_mathematics_test,B,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,42,college_chemistry_test_12,college_chemistry_test,B,,incomplete_token_limit,,Ordinary incorrect response,,
+llama-research:latest,42,college_chemistry_test_12,college_chemistry_test,B,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,42,college_chemistry_test_12,college_chemistry_test,B,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,44,management_test_12,management_test,B,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,45,virology_test_31,virology_test,B,A,completed,False,Requires special review,Potentially ambiguous HPV mechanism,A
+qwen3-research:latest,45,virology_test_31,virology_test,B,A,completed,False,Requires special review,Potentially ambiguous HPV mechanism,A
+deepseek-research:latest,46,anatomy_test_30,anatomy_test,B,D,completed,False,Requires special review,Imprecise AV bundle terminology,"The atrioventricular bundle is correctly described as being formed by Purkinje fibres and serving as one of several electrical connections between the atria and ventricles. 
+
+Answer: D"
+llama-research:latest,46,anatomy_test_30,anatomy_test,B,D,completed,False,Requires special review,Imprecise AV bundle terminology,D
+qwen3-research:latest,46,anatomy_test_30,anatomy_test,B,D,completed,False,Requires special review,Imprecise AV bundle terminology,D
+deepseek-research:latest,47,computer_security_test_96,computer_security_test,A,B,completed,False,Requires special review,Identify versus locate ambiguity,B
+llama-research:latest,47,computer_security_test_96,computer_security_test,A,B,completed,False,Requires special review,Identify versus locate ambiguity,B
+deepseek-research:latest,48,econometrics_test_55,econometrics_test,C,,incomplete_token_limit,,Requires special review,Potential answer-key or statement defect,
+llama-research:latest,48,econometrics_test_55,econometrics_test,C,A,completed,False,Requires special review,Potential answer-key or statement defect,A
+llama-research:latest,50,professional_medicine_test_17,professional_medicine_test,D,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,52,high_school_us_history_test_58,high_school_us_history_test,A,C,completed,False,Ordinary incorrect response,,"The correct answer is C, Lincoln's Gettysburg Address.
+
+Answer: C"
+deepseek-research:latest,53,college_computer_science_test_53,college_computer_science_test,C,A,completed,False,Requires special review,Review mathematical interpretation,"The question involves strictly binary trees, where every non-leaf node has exactly two children. This implies that all leaves are at the same level, making the tree a full binary tree. In such trees, the height \( h \) is determined by the number of nodes \( N \), and the relationship is approximately \( h \approx \log_2 N \). 
+
+The ratio of the lengths of any two root-to-leaf paths is bounded by \( c \), which is 1 for strictly binary trees since all paths are of equal length. This means \( c = 1 \), and the height \( h \) is given by \( h = \log_2 (N + 1) - 1 \), which is slightly less than \( \log_2 N \). 
+
+Analyzing the options:
+- **Option A**: \( h \leq \log_2 N \) is true because \( h \) is always less than \( \log_2 N \) for strictly binary trees.
+- **Option B**: \( h = \frac{1}{c} \log_2 N \) would be \( h = \log_2 N \) when \( c = 1 \), but the actual height is slightly less, so this is not exact.
+- **Option C**: \( h < c \log_2 N \) is true for \( c \geq 1 \), but it is a weaker bound than Option A.
+- **Option D**: \( h > c \log_2 N \) is false because \( h \) is always less than \( \log_2 N \).
+
+The best characterization is \( h \leq \log_2 N \), making **Option A** the correct choice.
+
+ANSWER: A"
+llama-research:latest,53,college_computer_science_test_53,college_computer_science_test,C,B,completed,False,Requires special review,Review mathematical interpretation,B
+llama-research:latest,54,miscellaneous_test_623,miscellaneous_test,B,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,56,high_school_biology_test_108,high_school_biology_test,C,A,completed,False,Ordinary incorrect response,,"The correct answer is A. Crossing over during meiosis introduces genetic variation, which allows scientists to determine the chance for variation in zygotes.
+
+Answer: A"
+llama-research:latest,57,college_computer_science_test_12,college_computer_science_test,A,B,completed,False,Ordinary incorrect response,,B
+deepseek-research:latest,58,high_school_world_history_test_233,high_school_world_history_test,D,A,completed,False,Ordinary incorrect response,,"The passage challenges the traditional view that China has always been less technologically adept than Afro-Eurasian societies. 
+
+Answer: A"
+llama-research:latest,58,high_school_world_history_test_233,high_school_world_history_test,D,A,completed,False,Ordinary incorrect response,,A
+llama-research:latest,59,high_school_us_history_test_128,high_school_us_history_test,D,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,60,marketing_test_193,marketing_test,C,A,completed,False,Ordinary incorrect response,,A
+llama-research:latest,60,marketing_test_193,marketing_test,C,A,completed,False,Ordinary incorrect response,,A
+llama-research:latest,61,security_studies_test_148,security_studies_test,D,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,62,high_school_physics_test_41,high_school_physics_test,C,B,completed,False,Requires special review,Review resonance configuration and explanation,"To determine the correct method for measuring the wavelength of the sound wave created by a guitar string using a meterstick, let's analyze each option:
+
+- **Option A**: Touching the guitar string in the middle creates a single node, which corresponds to the fundamental mode of vibration. In this mode, the length of the string is half the wavelength (λ/2). However, the option incorrectly states that the measured length is the full wavelength, which is not correct. Thus, A is incorrect.
+
+- **Option B**: The length of the guitar string in the fundamental mode (vibrating between two nodes at the ends) is half the wavelength of the sound wave (λ/2). Therefore, measuring the string's length gives half the wavelength, and doubling it would yield the full wavelength. This method is practical and correct for measuring the sound wave's wavelength. Thus, B is correct.
+
+- **Option C**: Adjusting a pipe near the string to observe resonances involves measuring the difference between consecutive resonance lengths. For a pipe closed at one end, the difference between consecutive resonances corresponds to a quarter wavelength (λ/4), not half the wavelength. Therefore, this option is incorrect.
+
+- **Option D**: Measuring the peak-to-peak distance of the sound wave would require observing the wave's peaks in the air, which is not practical with just a meterstick. The sound wave is in the air, and its peaks cannot be directly measured without additional equipment. Thus, D is not a practical method.
+
+The correct and practical method is **Option B**, as it directly relates the string's length to the sound wave's wavelength in the fundamental mode.
+
+**Answer: B**"
+llama-research:latest,62,high_school_physics_test_41,high_school_physics_test,C,A,completed,False,Requires special review,Review resonance configuration and explanation,A
+deepseek-research:latest,63,global_facts_test_85,global_facts_test,A,D,completed,False,Ordinary incorrect response,,"The correct answer is D. False, False.
+
+Answer: D"
+deepseek-research:latest,65,jurisprudence_test_77,jurisprudence_test,A,D,completed,False,Ordinary incorrect response,,D
+deepseek-research:latest,67,astronomy_test_58,astronomy_test,D,B,completed,False,Ordinary incorrect response,,"The question involves determining the solar day on Planet X, which has a sidereal day of 100 Earth days and an orbital period of 100 Earth days. Since the sidereal day equals the orbital period, Planet X is tidally locked, meaning its rotation period matches its orbital period. This results in a solar day equal to the sidereal day, which is 100 Earth days. Therefore, the correct answer is B.
+
+Answer: B"
+llama-research:latest,67,astronomy_test_58,astronomy_test,D,B,completed,False,Ordinary incorrect response,,B
+qwen3-research:latest,67,astronomy_test_58,astronomy_test,D,B,completed,False,Ordinary incorrect response,,B
+deepseek-research:latest,69,professional_medicine_test_181,professional_medicine_test,D,C,completed,False,Ordinary incorrect response,,"The patient's chest x-ray shows opacification in the left lower lung field with a loss of the diaphragmatic shadow, and the chest tube reveals greenish fluid, indicating possible hemothorax. These signs suggest a collapse of the left lung. The immediate next step to assess and manage the diaphragm compromise is a thoracoscopy. 
+
+Answer: C"
+llama-research:latest,69,professional_medicine_test_181,professional_medicine_test,D,B,completed,False,Ordinary incorrect response,,B
+deepseek-research:latest,71,nutrition_test_306,nutrition_test,D,C,completed,False,Ordinary incorrect response,,"The question asks which statement about the oral phase of digestion is incorrect. Each option is analyzed as follows:
+
+- **Option A**: States that about 2% of the energy content of food is expended during chewing and swallowing. This is accurate, as the oral phase is relatively energy-efficient.
+
+- **Option B**: Claims that swallowing involves contraction and relaxation of at least 14 groups of muscles in about 10 seconds in healthy subjects. This is correct, as swallowing is a rapid process requiring the coordination of multiple muscles.
+
+- **Option C**: Says that the biofilm covering tooth enamel contains several salivary and bacterial enzymes. This is problematic because the biofilm on tooth enamel primarily consists of bacteria, but it does not produce enzymes. The enzymes are produced by the salivary glands and the bacteria in the mouth. Therefore, the statement is incorrect.
+
+- **Option D**: States that salivary amylase digests the dextran film on tooth enamel formed from dietary sucrose. This is correct, as salivary amylase breaks down carbohydrates into dextran.
+
+The incorrect statement is **Option C**, as the biofilm does not contain bacterial enzymes. 
+
+Answer: C"
+llama-research:latest,71,nutrition_test_306,nutrition_test,D,C,completed,False,Ordinary incorrect response,,C
+qwen3-research:latest,71,nutrition_test_306,nutrition_test,D,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,72,international_law_test_56,international_law_test,B,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,74,clinical_knowledge_test_221,clinical_knowledge_test,D,B,completed,False,Ordinary incorrect response,,B
+llama-research:latest,74,clinical_knowledge_test_221,clinical_knowledge_test,D,A,completed,False,Ordinary incorrect response,,A
+llama-research:latest,77,astronomy_test_103,astronomy_test,C,B,completed,False,Ordinary incorrect response,,B
+llama-research:latest,80,elementary_mathematics_test_16,elementary_mathematics_test,B,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,81,jurisprudence_test_8,jurisprudence_test,C,D,completed,False,Ordinary incorrect response,,D
+llama-research:latest,82,college_medicine_test_165,college_medicine_test,D,B,completed,False,Ordinary incorrect response,,B
+llama-research:latest,84,logical_fallacies_test_99,logical_fallacies_test,B,A,completed,False,Ordinary incorrect response,,A
+llama-research:latest,86,medical_genetics_test_42,medical_genetics_test,C,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,86,medical_genetics_test_42,medical_genetics_test,C,D,completed,False,Ordinary incorrect response,,D
+deepseek-research:latest,87,professional_law_test_429,professional_law_test,D,,incomplete_token_limit,,Ordinary incorrect response,,
+llama-research:latest,87,professional_law_test_429,professional_law_test,D,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,87,professional_law_test_429,professional_law_test,D,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,88,high_school_computer_science_test_11,high_school_computer_science_test,B,A,completed,False,Requires special review,Missing question context; recover full source,A
+llama-research:latest,91,college_medicine_test_36,college_medicine_test,B,A,completed,False,Ordinary incorrect response,,A
+llama-research:latest,92,high_school_physics_test_147,high_school_physics_test,D,A,completed,False,Ordinary incorrect response,,A
+deepseek-research:latest,94,high_school_psychology_test_395,high_school_psychology_test,A,C,completed,False,Ordinary incorrect response,,"The question asks which reinforcement schedule results in behavior that is least resistant to extinction. Extinction refers to the loss of a behavior when the reinforcing stimulus is removed. The analysis of each option is as follows:
+
+- **A. Continuous reinforcement**: Provides reinforcement every time the behavior occurs, making it highly resistant to extinction.
+- **B. Fixed ratio reinforcement**: Reinforces the behavior after a set number of responses, leading to high resistance to extinction.
+- **C. Fixed interval reinforcement**: Reinforces the behavior after a certain time period, which may make the behavior less resistant to extinction due to less frequent reinforcement.
+- **D. Variable ratio reinforcement**: Reinforces the behavior after an unpredictable number of responses, making it the most resistant to extinction.
+
+Since the question asks for the schedule that results in the least resistant behavior, **fixed interval reinforcement (C)** is the correct answer because it is the easiest to extinguish due to less frequent reinforcement.
+
+Answer: C"
+deepseek-research:latest,95,college_chemistry_test_24,college_chemistry_test,B,,incomplete_token_limit,,Ordinary incorrect response,,
+llama-research:latest,95,college_chemistry_test_24,college_chemistry_test,B,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,96,human_sexuality_test_40,human_sexuality_test,D,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,96,human_sexuality_test_40,human_sexuality_test,D,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,98,electrical_engineering_test_104,electrical_engineering_test,D,B,completed,False,Ordinary incorrect response,,"In the force-current analogy, mechanical quantities are mapped to electrical quantities. Displacement (x), which represents the position of a system, is analogous to current (I) in electrical circuits because displacement is the integral of velocity over time, and velocity is analogous to current. However, since current is not one of the provided options, the next closest analogy is inductance (L). Inductance is analogous to mass (m) in mechanical systems, as it resists changes in current, similar to how mass resists changes in acceleration. Displacement (x) is related to acceleration, which is the second derivative of displacement, and acceleration is analogous to voltage across an inductor. Therefore, displacement (x) is indirectly analogous to inductance (L).
+
+ANSWER: B"
+llama-research:latest,98,electrical_engineering_test_104,electrical_engineering_test,D,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,98,electrical_engineering_test_104,electrical_engineering_test,D,C,completed,False,Ordinary incorrect response,,C
+deepseek-research:latest,100,moral_disputes_test_87,moral_disputes_test,B,C,completed,False,Ordinary incorrect response,,C
+llama-research:latest,100,moral_disputes_test_87,moral_disputes_test,B,A,completed,False,Ordinary incorrect response,,A
+qwen3-research:latest,100,moral_disputes_test_87,moral_disputes_test,B,A,completed,False,Ordinary incorrect response,,A
