@@ -41,7 +41,3 @@ This repository is a record of one experimental environment and is not a claim t
 
 Check all files for private information before publication. The original experiment was performed on a local Windows system; local user paths have been redacted where detected.
 
-## Related implementation repository
-
-Implementation scripts and model configurations are maintained separately:
-https://github.com/shrisantaka/llm-open-weight-model-evaluation
